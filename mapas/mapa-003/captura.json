@@ -1,0 +1,22 @@
+{
+  "map": 3,
+  "observed_objects": 48388,
+  "isolated_map_objects": 799,
+  "isolated_hierarchy_complete": true,
+  "capture_complete": false,
+  "dedicated_script_instances": 334,
+  "dedicated_sources": 330,
+  "dedicated_unavailable": 4,
+  "script_files": 400,
+  "missing_source_paths": 4,
+  "hashes_verified": true,
+  "scripts_executed": false,
+  "map_name": "Shiverpeak",
+  "color": "neve",
+  "script_folders": {
+    "lote-001": 100,
+    "lote-002": 100,
+    "lote-003": 100,
+    "lote-004": 100
+  }
+}

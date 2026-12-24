@@ -1,7 +1,17 @@
-# Mapa 2
+# Mapa 2 — Sands Of Eternity
 
-Captura separada: 50.093 objetos observados; modelo Map isolado com 745 objetos e hierarquia completa. A captura visual continua parcial por lacunas de propriedades e referências.
+Identificação: **areia**.
 
-`captura-mapa-002.zip` inclui a cena temporal, modelo isolado, relatórios e scripts recuperados, organizados em lotes de até 100. `scripts/` contém as 330 fontes da varredura dedicada (100/100/100/30); `observacoes/` preserva outras 96 fontes/versões coletadas durante a gravação. Instâncias de personagens e versões temporais podem repetir comportamentos.
+426 fontes/versões recuperadas; scripts organizados em lotes de até 100.
 
-Os scripts não foram executados e a equivalência com o código original não foi verificada. Há quatro instâncias sem fonte na varredura dedicada: três não suportadas pelo decompilador e uma indisponível no cliente. Os relatórios detalham as outras lacunas da gravação. Os dados do primeiro mapa permanecem preservados.
+| Pasta | Scripts |
+| --- | ---: |
+| [scripts/lote-001](scripts/lote-001) | 100 |
+| [scripts/lote-002](scripts/lote-002) | 100 |
+| [scripts/lote-003](scripts/lote-003) | 100 |
+| [scripts/lote-004](scripts/lote-004) | 100 |
+| [scripts/lote-005](scripts/lote-005) | 26 |
+
+[Modelo isolado](modelo/Map.partial.rbxmx) · [Captura com cena e scripts](captura-mapa-002.zip)
+
+`manifest.json` relaciona as fontes aos caminhos capturados e seus hashes. `fontes-ausentes.json` e `relatorios/` documentam as lacunas. A cena é uma união de observações temporais; a captura visual é parcial. A equivalência dos scripts reconstruídos não foi verificada e eles não foram executados.

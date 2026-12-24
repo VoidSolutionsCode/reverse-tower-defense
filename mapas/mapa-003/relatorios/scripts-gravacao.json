@@ -1,0 +1,1696 @@
+{
+  "scripts_found": 277,
+  "sources_already_present": 0,
+  "sources_recovered": 273,
+  "sources_unavailable": 4,
+  "recovered_source_bytes": 24231641,
+  "unavailable_reasons": {
+    "bytecode-not-recorded": 1,
+    "decompiler-unsupported": 3
+  },
+  "raw_payload_table_present": true,
+  "scripts_executed": false,
+  "gameplay_equivalence_verified": false,
+  "pending_scripts": {
+    "schema": "vac.pending-scripts.v1",
+    "state": "finished",
+    "requested": true,
+    "attempted": 3,
+    "captures_saved": 3,
+    "captures_staged": 3,
+    "omitted": 0,
+    "payload_bytes": 26752,
+    "limits": {
+      "payload_bytes": 67108864,
+      "entries": 8192
+    },
+    "archive_committed": true,
+    "source_recovery_complete": false,
+    "bytecode_executed": false,
+    "errors": [],
+    "archive_file": "C:\\Users\\Carlos\\Desktop\\Captura-Lobby-Mapa-20261223\\mapa-003\\Export-824bac9b0151\\pending-scripts.zip"
+  },
+  "results": [
+    {
+      "id": "a000002b4a732b550",
+      "status": "unavailable",
+      "reason": "bytecode-not-recorded"
+    },
+    {
+      "id": "a000002b4a732b010",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8306fc190",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-protected-calls-v9"
+    },
+    {
+      "id": "a000002c8306fc510",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8306ffb50",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d94f20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-method-calls-v8"
+    },
+    {
+      "id": "a000002c830b2b550",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-method-calls-v8"
+    },
+    {
+      "id": "a000002c83a2520a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-method-calls-v8"
+    },
+    {
+      "id": "a000002c83a2526a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a253720",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-generic-iteration-v11"
+    },
+    {
+      "id": "a000002c83a25d020",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-method-calls-v8"
+    },
+    {
+      "id": "a000002c83a257920",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a25a4a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a259720",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-generic-iteration-v11"
+    },
+    {
+      "id": "a000002c8308b4f20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-generic-iteration-v11"
+    },
+    {
+      "id": "a000002c8308b4da0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-generic-iteration-v11"
+    },
+    {
+      "id": "a000002c8308b4c20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-straight-line-v1"
+    },
+    {
+      "id": "a000002c8308b3d20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308b2b20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308b5220",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-forward-flow-v10"
+    },
+    {
+      "id": "a000002c8308b1f20",
+      "status": "unavailable",
+      "reason": "decompiler-unsupported",
+      "backend": null
+    },
+    {
+      "id": "a000002c8308bee20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308bf8a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308bf2a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308bfd20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308bfba0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308bfa20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308beb20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308bf5a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308bf420",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-forward-flow-v10"
+    },
+    {
+      "id": "a000002c8308bcba0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308be3a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-forward-flow-v10"
+    },
+    {
+      "id": "a000002c8308be520",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-generic-iteration-v11"
+    },
+    {
+      "id": "a000002c8308beca0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308befa0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b48f5dd4a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b49d306f50",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c85033ef10",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c829207810",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c85033e810",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8306f25d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84fd10650",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c831386690",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4b3cb9250",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4b3cbb550",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c854049090",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4b3cbbfd0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c85404fb50",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c831389250",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84fd1fb50",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c85033d690",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d90720",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d998a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9fba0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a257320",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9e220",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9be20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d90120",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d90a20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9a320",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d941a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d91f20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d96420",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9d7a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d94c20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d93ea0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d932a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9e9a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d98220",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-generic-iteration-v11"
+    },
+    {
+      "id": "a000002c828d9bb20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-generic-iteration-v11"
+    },
+    {
+      "id": "a000002c828d9f2a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9cd20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-method-calls-v8"
+    },
+    {
+      "id": "a000002c828d9b520",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-generic-iteration-v11"
+    },
+    {
+      "id": "a000002c828d93420",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d965a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-generic-iteration-v11"
+    },
+    {
+      "id": "a000002c828d9eca0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9d320",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9a1a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-generic-iteration-v11"
+    },
+    {
+      "id": "a000002c828d91920",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d94aa0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-generic-iteration-v11"
+    },
+    {
+      "id": "a000002c828d926a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9c720",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d98820",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d92220",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d95220",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d98ca0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d90420",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d94320",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9c2a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9dda0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9ca20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d96120",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d92b20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9d020",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-generic-iteration-v11"
+    },
+    {
+      "id": "a000002c828d95ca0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9cea0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9a020",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d911a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d923a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d944a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4b3cb17d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83138a050",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a25e9a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-straight-line-v1"
+    },
+    {
+      "id": "a000002c8308b50a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-straight-line-v1"
+    },
+    {
+      "id": "a000002c8308b41a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-protected-calls-v9"
+    },
+    {
+      "id": "a000002c8308b56a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-method-calls-v8"
+    },
+    {
+      "id": "a000002c8308b2e20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-forward-flow-v10"
+    },
+    {
+      "id": "a000002c8308b3420",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c830b26310",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c830b2d850",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c830b25a50",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c830b25c10",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c830b209d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c830b21610",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c830b27810",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c830b23590",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c830b23050",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c830b217d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c830b22410",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c85033a210",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c854042410",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c854047b90",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c82808e650",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c854047f10",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9f720",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9eb20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d974a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9fa20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9b9a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a25d4a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a25c420",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a2547a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a250420",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a252b20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-method-calls-v8"
+    },
+    {
+      "id": "a000002c83a25e6a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a253ea0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-upvalues-v5"
+    },
+    {
+      "id": "a000002c83a253d20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a253a20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a251620",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a255ca0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-open-calls-v7"
+    },
+    {
+      "id": "a000002c83a25d320",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a256420",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a2514a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a2586a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a25af20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a258820",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a253420",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a25e520",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a259ea0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-method-calls-v8"
+    },
+    {
+      "id": "a000002c83a252e20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a25b9a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a252520",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a251aa0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-forward-flow-v10"
+    },
+    {
+      "id": "a000002c83a2538a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a257f20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a254da0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a257020",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-protected-calls-v9"
+    },
+    {
+      "id": "a000002c83a256720",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-generic-iteration-v11"
+    },
+    {
+      "id": "a000002c83a258220",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d929a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d97f20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9c8a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d91da0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d97320",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d99a20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d947a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9e520",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-generic-iteration-v11"
+    },
+    {
+      "id": "a000002c828d91020",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d96720",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d908a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d95820",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9c420",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d96ba0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9c120",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9bca0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d94920",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d94620",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9c5a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d99ea0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d94020",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d99d20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d971a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9efa0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9b3a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d97da0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d959a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d96a20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d99420",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d99120",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d9df20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d95b20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a259ba0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a25b3a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308b6720",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308b2ca0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308b38a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308b5fa0",
+      "status": "unavailable",
+      "reason": "decompiler-unsupported",
+      "backend": null
+    },
+    {
+      "id": "a000002c8308b3ea0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308b1aa0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-forward-flow-v10"
+    },
+    {
+      "id": "a000002c8308b20a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308b6420",
+      "status": "unavailable",
+      "reason": "decompiler-unsupported",
+      "backend": null
+    },
+    {
+      "id": "a000002c8308b26a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308b4aa0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308b59a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308b4320",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308bf720",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d905a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83a25ac20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-straight-line-v1"
+    },
+    {
+      "id": "a000002c83a25b220",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c828d95520",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-globals-v6"
+    },
+    {
+      "id": "a000002c828d90d20",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308b62a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8308b35a0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4bf976d90",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84fd12cd0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c830c3cdd0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8306f3ad0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83653be10",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c85035c190",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8365395d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c836539cd0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4b3cb79d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83653f610",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c830b27650",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83653b010",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b498b4ba90",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8365348d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c83653df50",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c850355350",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b498b4aad0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c85035ba90",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c85035dd90",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4b5240f10",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c85035a050",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b498b479d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4b5245f90",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b498b45f90",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c830c35190",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4b3cb02d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b498b4c350",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4b5242250",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4c00d48d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84dcf1610",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4bf975a50",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84dcf4a90",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4b3cbc350",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84dcfe110",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84dcfc6d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4b524e2d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84dcf4390",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4b52410d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84dcf5c10",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4b5248610",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8306f4fd0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c831383750",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84dcf6310",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4c00d2e90",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8241d5890",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b497b9c190",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c8241d7f10",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c831389790",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b497b93750",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84de12cd0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84de17f10",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b497b902d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b497b9b1d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84a07f7d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c835b395d0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84a076f50",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84a075dd0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84a07bfd0",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84a07a590",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4c00d5190",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c84a071d10",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c85033c890",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002b4c00d2410",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    },
+    {
+      "id": "a000002c85652d310",
+      "status": "available",
+      "reason": null,
+      "backend": "builtin-register-results-v12"
+    }
+  ]
+}

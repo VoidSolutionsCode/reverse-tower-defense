@@ -1,0 +1,2668 @@
+{
+  "schema": "vac.github-scripts.v1",
+  "scripts": 331,
+  "folders": {
+    "lote-001": 100,
+    "lote-002": 100,
+    "lote-003": 100,
+    "lote-004": 31
+  },
+  "max_scripts_per_folder": 100,
+  "bytes": 27147129,
+  "missing_sources": 5,
+  "possible_secret_files": [],
+  "scripts_executed": false,
+  "source_text_preserved": true,
+  "original_comments_names_guaranteed": false,
+  "gameplay_equivalence_verified": false,
+  "files": [
+    {
+      "file": "scripts/lote-001/00001_LoadingScript.client.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerGui.LoadingGui.MainFrame.LoadingScript",
+      "class_name": "LocalScript",
+      "sha256": "099b93fb99732446d04d918a7a526ef42371eec2a2f59ef63684558586dbace8",
+      "bytes": 114720,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00002_AutoSpawnSlotsLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.AutoSpawnSlotsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "c045086da4d286454632b59890c1ddc8accf3220edb28c9dc08dce6328c9bf6b",
+      "bytes": 28053,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00003_BigEffectsLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.BigEffectsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "6ed694be7331efa9fa1c2ceb3934f9292b3747008a79a31fc22d3c39a5cd3a32",
+      "bytes": 2490,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00004_BlackholePullLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.BlackholePullLocal",
+      "class_name": "ModuleScript",
+      "sha256": "357a0897f511e37ddc58b38bd90d2789f8071da9df7be6a04d2ec66b22c9ef23",
+      "bytes": 42137,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00005_BossSecondPhaseLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.BossSecondPhaseLocal",
+      "class_name": "ModuleScript",
+      "sha256": "75367eb3deee0f205a16046cea0d4dd781229018dadd11bd29c9f1ea157a372b",
+      "bytes": 115401,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00006_CatchFallingPlayer.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.CatchFallingPlayer",
+      "class_name": "ModuleScript",
+      "sha256": "d82ef36476c386539423919f0214739ea8f8b4ba1d276334c2cacaaabc03070a",
+      "bytes": 25991,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00007_ChatTags.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.ChatTags",
+      "class_name": "ModuleScript",
+      "sha256": "8d6890fd8e854d4181620c9bf54e45e427649b7630686c059c89cc293102e6c8",
+      "bytes": 30283,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00008_ClickOutsideCloseLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.ClickOutsideCloseLocal",
+      "class_name": "ModuleScript",
+      "sha256": "57d1bf218c3846c4d0ce8185ec5723622ef1fbc49b464baed5f340e0612bad70",
+      "bytes": 39206,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00009_CooldownVisualsLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.CooldownVisualsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "d3bc679cc58b1460dc1af5c42b0e931737bb6d791cc1e4efa6056901de6d7cf1",
+      "bytes": 103577,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00010_CrimsonBarrierLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.CrimsonBarrierLocal",
+      "class_name": "ModuleScript",
+      "sha256": "9a9827ae183e694f6e231336291867c5f8826d7f2fb195093678c6e9e09d1802",
+      "bytes": 133962,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00011_DevBillboardLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.DevBillboardLocal",
+      "class_name": "ModuleScript",
+      "sha256": "dfdeb939473f6dbd1ab1285e463174a840102ef91cb9709c4ebb2dab6ab1b08c",
+      "bytes": 12229,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00012_DeviceIconsHandler.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.DeviceIconsHandler",
+      "class_name": "ModuleScript",
+      "sha256": "ac4fd60e3a71d709c8d62c50003caa7c21e625b8a2e9c39fce96e93299fc4726",
+      "bytes": 45935,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00013_EffectsLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.EffectsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "5478b6c8112e8cf3a28456e6eb596cc51a19b3d289bd1694805328170e49ec96",
+      "bytes": 11372,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00014_EvoRainbowLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.EvoRainbowLocal",
+      "class_name": "ModuleScript",
+      "sha256": "6ee12a93f51a7fe884caa091fb9e9470fa3fd800de20cb94e4a75d1447cc595c",
+      "bytes": 36405,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00015_GamepadNavigationLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.GamepadNavigationLocal",
+      "class_name": "ModuleScript",
+      "sha256": "e99322b73a323697ac7fef644d7dc2b7b1b3fb05b52856c2bac9dd1448757a0c",
+      "bytes": 129285,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00016_ActiveModifiers.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.ActiveModifiers",
+      "class_name": "ModuleScript",
+      "sha256": "e31b71708d30cbf092896636d5d7e2698f6b38999c107820c52af95ac90cbd9f",
+      "bytes": 143572,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00017_AdminPanelLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.AdminPanelLocal",
+      "class_name": "ModuleScript",
+      "sha256": "18cdab155b5e9b0a83d014b2fe596178287ad6960eaaa2428e6f2f97c8d3f360",
+      "bytes": 105487,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00018_Announcements.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.Announcements",
+      "class_name": "ModuleScript",
+      "sha256": "de37c69d7f4da1b25372b3532ff5a9f4b44a047be39fff0b66c4b202aab0b43c",
+      "bytes": 17185,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00019_Bob.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.Bob",
+      "class_name": "ModuleScript",
+      "sha256": "ff3d2784cd775d704679c472fafefa67e0d51cac07f40de247d8b7bb10eaf696",
+      "bytes": 88470,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00020_AllDialogues.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.Bob.AllDialogues",
+      "class_name": "ModuleScript",
+      "sha256": "1a1ea15dccdc8af6b8d75edd28be315fb62b7be6161dca9e9d79b99f57601ccd",
+      "bytes": 18696,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00021_UISpotlightsModule.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.Bob.UISpotlightsModule",
+      "class_name": "ModuleScript",
+      "sha256": "e79c1c3c04ce7a504465ae9935e31b7fd1caa8a488e3581c19cdac6ee794493a",
+      "bytes": 16064,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00022_CmdLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.CmdLocal",
+      "class_name": "ModuleScript",
+      "sha256": "3f7ecda709f4683028e6f4852c501a3c412d16ac6e867037855caec443e407de",
+      "bytes": 86322,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00023_Descriptions.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.Descriptions",
+      "class_name": "ModuleScript",
+      "sha256": "b2e204281b9504702927ed4725f1e241bdf3a419a39430a6865db8259714023b",
+      "bytes": 44176,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00024_EndlessLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.EndlessLocal",
+      "class_name": "ModuleScript",
+      "sha256": "ff54603fd862dc6919223e3d0a28785c16b515b30d628420956fdfdc489186bf",
+      "bytes": 121083,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00025_EnergyGui.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.EnergyGui",
+      "class_name": "ModuleScript",
+      "sha256": "d148d143f3595375b81af03a7b57b2dfda7de1e0169a0e97f9e0d395cafc8f3a",
+      "bytes": 46542,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00026_EquipSlotsLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.EquipSlotsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "26a5e7837de7f964a38f7092f3ad9f19267359a0e3becd852c67a9f7ec76ae70",
+      "bytes": 39645,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00027_GlobalAnnouncementLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.GlobalAnnouncementLocal",
+      "class_name": "ModuleScript",
+      "sha256": "e9e84a5a79d9d3013afca3f986f93d850a409cae5d39de6de9fef66eabce8b05",
+      "bytes": 170031,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00028_InfosHandler.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.InfosHandler",
+      "class_name": "ModuleScript",
+      "sha256": "3413d3ed25bba3e9e28fd0ddf0c5c08a232e72f9f8e411b7bf45aaecc4b2781a",
+      "bytes": 44487,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00029_InvasionGui_Waves.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.InvasionGui/Waves",
+      "class_name": "ModuleScript",
+      "sha256": "f02a3ca079ca36cf467b36eee2e82f76832d6e8324913c55dddd8f5a70165831",
+      "bytes": 131067,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00030_Inventory.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.Inventory",
+      "class_name": "ModuleScript",
+      "sha256": "338880f157ff5188cbd1acd92e3218b39f5b626b7888b0a90d0fac796a1b022e",
+      "bytes": 287730,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00031_LoadoutsLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.LoadoutsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "3c603de5da40130e0ec60766a52c6ffbea7308ab4f2619987d104688033a173b",
+      "bytes": 85942,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00032_Main.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.Main",
+      "class_name": "ModuleScript",
+      "sha256": "6048ec8bc2de270ebb01854d7dec5adf8d09d2291ad440cc882d509855c3f37a",
+      "bytes": 97771,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00033_MerchantLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.MerchantLocal",
+      "class_name": "ModuleScript",
+      "sha256": "3517f34ccd1795e03a97ff9ce46f0786f8ccf5f34a4f9fa77d214a2a76d3f5c2",
+      "bytes": 303312,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00034_MerchantStatsLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.MerchantStatsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "44e6ba5f48446ae7fb87f30541e177bf3563aa7eb5405bbe760dea421e1b6f54",
+      "bytes": 52499,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00035_NightmareModifierLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.NightmareModifierLocal",
+      "class_name": "ModuleScript",
+      "sha256": "48e3d13d67743b0aad214d5c99a9bffd63874b5c49ad555b00f4fa5cb4face44",
+      "bytes": 58944,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00036_Notifications.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.Notifications",
+      "class_name": "ModuleScript",
+      "sha256": "3def9ad5e47723e4f896a25d0b7f131ef59b9666e0bb95b0828578927f13b697",
+      "bytes": 75066,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00037_OvertimeWarningLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.OvertimeWarningLocal",
+      "class_name": "ModuleScript",
+      "sha256": "57c86f6dc090f0c36140418bb0ae2fa318ef78bf805effefa53df96194a1baae",
+      "bytes": 81139,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00038_PlayerListLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.PlayerListLocal",
+      "class_name": "ModuleScript",
+      "sha256": "7b660d70fc8b7f3509ddad824295c0502e1b24786e7935aa6538718c831bee73",
+      "bytes": 169349,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00039_PotionsLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.PotionsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "2cd6d644e9f37771c874103fa4c134543930c67ff61e6cd2eb706282d32fce1f",
+      "bytes": 77236,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00040_Ready.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.Ready",
+      "class_name": "ModuleScript",
+      "sha256": "3456b110b0aa4e40582cd11232d9500ad121813086659902855620e97979f7f6",
+      "bytes": 50702,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00041_ResultsGui.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.ResultsGui",
+      "class_name": "ModuleScript",
+      "sha256": "29bc7acd083b23c84eae173d4a8cbba8d115709f43035896d4d54f55249def32",
+      "bytes": 170398,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00042_Settings.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.Settings",
+      "class_name": "ModuleScript",
+      "sha256": "974ff6b4e8c88401f67e26c2645c911bb36883b7d11e18a1e71ffc371bef4769",
+      "bytes": 97082,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00043_SpawnUnitsLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.SpawnUnitsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "3da5596999c73bb7ecab947239eafa6e0e77643dbe6223c389df3a88624fcffd",
+      "bytes": 530897,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00044_TimeSpeedLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.TimeSpeedLocal",
+      "class_name": "ModuleScript",
+      "sha256": "a4f10ede39a0743aea1ac7a920c65d7310301373dbc7c731974666016c7bf757",
+      "bytes": 86588,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00045_TitleUnlockedLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.TitleUnlockedLocal",
+      "class_name": "ModuleScript",
+      "sha256": "0904389f506e9950f131223e43b17ada298e31f95c8d5acbeef01e71ad83fc99",
+      "bytes": 61745,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00046_Titles.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.Titles",
+      "class_name": "ModuleScript",
+      "sha256": "a878aab3a92df11d8e15de19dcd7b9c3f4d10f81531292bca81e0c132a00969a",
+      "bytes": 110333,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00047_UnitDescFrame.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.UnitDescFrame",
+      "class_name": "ModuleScript",
+      "sha256": "8983f9dfef5c3d251ca8ab404e20f407efb5f6be8c047de7dca68452a8a9e1f2",
+      "bytes": 105569,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00048_Units.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.Units",
+      "class_name": "ModuleScript",
+      "sha256": "fd874255ab0fab120f4a3cfcf26c81d7d3c913e91d2a9624817eb6374f9cb4e5",
+      "bytes": 322189,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00049_WorkLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.Gui.WorkLocal",
+      "class_name": "ModuleScript",
+      "sha256": "937eae038239a51d42af99320b1e7fac6cb0cbb2afe494a1ec3631a515ffe997",
+      "bytes": 20390,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00050_HijackedTowersLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.HijackedTowersLocal",
+      "class_name": "ModuleScript",
+      "sha256": "a98d6b624752740906d258b3025055f0884220bb32b39154b39035a1e64dd7c1",
+      "bytes": 82576,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00051_LvlStyleLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.LvlStyleLocal",
+      "class_name": "ModuleScript",
+      "sha256": "00175993f4b45db435c1c4c7a267a69887879106cefe1c400ae258bc3cdd6490",
+      "bytes": 419572,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00052_MaxedUnitVfxLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.MaxedUnitVfxLocal",
+      "class_name": "ModuleScript",
+      "sha256": "ac2508496e213ae4243507e02d371dd809d7f2a3598394cecae3238d53f61a7e",
+      "bytes": 24804,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00053_MerchantBillboardLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.MerchantBillboardLocal",
+      "class_name": "ModuleScript",
+      "sha256": "8fb27a6a53e96b519f04bdf16013c84395e37f27692a608cd23f9e5b06292c54",
+      "bytes": 45774,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00054_MerchantVisitLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.MerchantVisitLocal",
+      "class_name": "ModuleScript",
+      "sha256": "ad723d8961bade9cef30e06b52092cf0b786ab18d0eeb50b1f3f31c12ab38e26",
+      "bytes": 82789,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00055_MobileGuiScaleLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.MobileGuiScaleLocal",
+      "class_name": "ModuleScript",
+      "sha256": "c20eba4a547b290f4f8109facc7d2fde3ba5192341a20242b57c3f55447cd63c",
+      "bytes": 105482,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00056_MovementGuardLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.MovementGuardLocal",
+      "class_name": "ModuleScript",
+      "sha256": "a81fc1c8aa608bd90b4523cb1e3edc92ed5c85beeeeac79b7b216c700820ab20",
+      "bytes": 116735,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00057_NightModeLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.NightModeLocal",
+      "class_name": "ModuleScript",
+      "sha256": "abb520e764e5aabe72c5363b7d32ab90124b0d0cc4fbb603f4a3c1ee85476078",
+      "bytes": 172088,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00058_OnHitAoeVfxLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.OnHitAoeVfxLocal",
+      "class_name": "ModuleScript",
+      "sha256": "e5f67f4d0ce76f158c71f4db3546a33e7cf683d3888ff99b93c20b5004277e14",
+      "bytes": 26176,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00059_PhotoModeLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.PhotoModeLocal",
+      "class_name": "ModuleScript",
+      "sha256": "2b4b780b44c74510e2a8a1868a83af8c641e6f23a973b6064bddb6d4eecb565f",
+      "bytes": 162271,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00060_RunesFollow.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.RunesFollow",
+      "class_name": "ModuleScript",
+      "sha256": "2cca5ab7d8a14471b6fa965aa248428d83cedb6399964250dc8509c483fccbc8",
+      "bytes": 51915,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00061_SettingsApplyLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.SettingsApplyLocal",
+      "class_name": "ModuleScript",
+      "sha256": "afb4cecc9a167d5e0d320d0b78e64f5e3051b994162df8c97228150f9ea70f41",
+      "bytes": 94813,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00062_SfxStackLimiterLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.SfxStackLimiterLocal",
+      "class_name": "ModuleScript",
+      "sha256": "0889ae800799a36247f10b40ba2efde23eb9ad87e7944b8975e6c1778c3b258a",
+      "bytes": 62224,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00063_SkillTreeBatchLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.SkillTreeBatchLocal",
+      "class_name": "ModuleScript",
+      "sha256": "0e60113b809645ff1d7e670d3d3ad2100c672ac27b8fd49d2c7fe9db04018dc1",
+      "bytes": 169703,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00064_SkillTreeSlotsLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.SkillTreeSlotsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "e96f98a8a1ecdcbefdc122ad85092409680808e10efa4cc49ac664e1c45d63a8",
+      "bytes": 60533,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00065_SpinModelsLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.SpinModelsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "7251960ab9351ad5d15638a785bdcef5e537786ef0107f117958d709a3b0c003",
+      "bytes": 13309,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00066_TopbarGuisLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.TopbarGuisLocal",
+      "class_name": "ModuleScript",
+      "sha256": "2cead944dd88f13bed2c367120371cb9dfa97ec89db6608f1d607a7405311db0",
+      "bytes": 68540,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00067_TowerDesc.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.TowerDesc",
+      "class_name": "ModuleScript",
+      "sha256": "b883d518b1967acca2dfabe8fa5ba6f0730a94a4a6fce9e01f07d976876adb6a",
+      "bytes": 148749,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00068_TowersLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.TowersLocal",
+      "class_name": "ModuleScript",
+      "sha256": "50e3b588c87411978afd4fa9464b635821cfdbbf64a213affb9c355b9e847ec4",
+      "bytes": 318142,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00069_UiScaleLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.UiScaleLocal",
+      "class_name": "ModuleScript",
+      "sha256": "7b8b79363d1c35010536f1a1820bb1239f48aa27350d93204a51fbf1f9a27263",
+      "bytes": 71796,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00070_UndeadTowersLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.UndeadTowersLocal",
+      "class_name": "ModuleScript",
+      "sha256": "f553daddd5d6c397426f5352f9f5496eeb02767ce65d31b3f2fbdd11b46cbe21",
+      "bytes": 194504,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00071_UndeadUnitsLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.UndeadUnitsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "324c4f801ae6c5f640d15e1d119f5dc957b758906c66272944e0f9fcdb8a9a66",
+      "bytes": 152066,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00072_UnitAbilitiesVfx.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.UnitAbilitiesVfx",
+      "class_name": "ModuleScript",
+      "sha256": "b5f679eca80757ce9b1ef410a413961ec9da09bd325cdc6452423ccda4f432c9",
+      "bytes": 114020,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00073_UnitChargeVfxLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.UnitChargeVfxLocal",
+      "class_name": "ModuleScript",
+      "sha256": "17aa066c96a0f28078646d70e8d541ade2cec63ebd3591dde81d14652a2ad089",
+      "bytes": 31518,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00074_UnitDescLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.UnitDescLocal",
+      "class_name": "ModuleScript",
+      "sha256": "834afff38f47d1a3da5637d634dbbac5d688d56966dd0eb6efb6a1760800930c",
+      "bytes": 147502,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00075_UnitLodLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.UnitLodLocal",
+      "class_name": "ModuleScript",
+      "sha256": "25ad2b481074e50bdc6bf61b343a39145f9694111c945ed84e39a75b484827e1",
+      "bytes": 137713,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00076_UnitRangeHoverLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.UnitRangeHoverLocal",
+      "class_name": "ModuleScript",
+      "sha256": "661b5e74afb03a338c2cfddd744395d717eeb87332b465b21fc0501b40afb9f5",
+      "bytes": 106491,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00077_UnitVfxBudgetLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.UnitVfxBudgetLocal",
+      "class_name": "ModuleScript",
+      "sha256": "8a36252bf24533425dfa4ec838bbd694ce2ef10975b931756fec0b78105c6695",
+      "bytes": 84329,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00078_UnitsVictoryFreezeLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.UnitsVictoryFreezeLocal",
+      "class_name": "ModuleScript",
+      "sha256": "d5280c5c986fb30da197ffe319d95572f120f4f32ae31de8a0a147c850459067",
+      "bytes": 32216,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00079_UnknownBroadcastLocal.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.UnknownBroadcastLocal",
+      "class_name": "ModuleScript",
+      "sha256": "389f3c45b28767080295e988d74105f64eedc42bd64e7932e13590e40c98bd77",
+      "bytes": 13918,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00080_ZoomInAndBlur.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ClientModules.ZoomInAndBlur",
+      "class_name": "ModuleScript",
+      "sha256": "f2d4c04102f1389c29273fdfd02d8def731937bdd320916d8cfae9e37db72aa4",
+      "bytes": 7606,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00081_Emitter2D.client.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.Emitter2D",
+      "class_name": "LocalScript",
+      "sha256": "0e605794a675f3c1a3a898e077897507e9d58fbecd1830fb7231868c9a96c67a",
+      "bytes": 33742,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00082_Emitter2D.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.Emitter2D.Emitter2D",
+      "class_name": "ModuleScript",
+      "sha256": "10503309f4f73d97e30a384b85cc67df7d0228bf54ec7c05bb3980540d968266",
+      "bytes": 184754,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00083_PlayerModule.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule",
+      "class_name": "ModuleScript",
+      "sha256": "f00e20ec5228c6f63f2650dca0ac6d25a2c796136949d266a6d4276da51b2ecc",
+      "bytes": 1887,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00084_CameraModule.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule",
+      "class_name": "ModuleScript",
+      "sha256": "a9fd1dce683b835058cb4a283a6078bd47a2bb830a332ac73698d6b9afdebcc5",
+      "bytes": 111175,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00085_BaseCamera.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.BaseCamera",
+      "class_name": "ModuleScript",
+      "sha256": "f5999038b44ffdb1cfd4343fcfed810c378cb2e53f80f27bd0ee2063c4b718de",
+      "bytes": 119873,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00086_BaseOcclusion.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.BaseOcclusion",
+      "class_name": "ModuleScript",
+      "sha256": "4e38a770f4c644813cefd2c152f2102e0c91c51ed70de8025de51d2a03cea230",
+      "bytes": 2777,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00087_CameraInput.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+      "class_name": "ModuleScript",
+      "sha256": "fd225ccf7bb9fcff9bd9b1be598f696840c2b771ff6b563852d5d617be75408d",
+      "bytes": 117256,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00088_CameraToggleStateController.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.CameraToggleStateController",
+      "class_name": "ModuleScript",
+      "sha256": "986af5769581e7124a4f46f84e122ddddc971590b411c3cacab39f1b96e74c73",
+      "bytes": 14827,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00089_CameraUI.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.CameraUI",
+      "class_name": "ModuleScript",
+      "sha256": "89f43c9236d3df31a8c757b3f5fb97380dec4209d8483afdb0729b4522cd5191",
+      "bytes": 1901,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00090_CameraUtils.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.CameraUtils",
+      "class_name": "ModuleScript",
+      "sha256": "689133a2f0caf9b2f8fd65834f244e5affd3e44983269be0853a131d61613fb8",
+      "bytes": 64690,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00091_ClassicCamera.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.ClassicCamera",
+      "class_name": "ModuleScript",
+      "sha256": "66e69dd3c02333f225705a2c910b47d8ade44f767bb1db8d5e84b179e58bbcd5",
+      "bytes": 42822,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00092_Invisicam.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.Invisicam",
+      "class_name": "ModuleScript",
+      "sha256": "19106199d1f4771c6d59a3ff8c00d357c47ce9ed5adad8ea0a784e055bbf3e77",
+      "bytes": 141686,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00093_LegacyCamera.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.LegacyCamera",
+      "class_name": "ModuleScript",
+      "sha256": "caae4a454ce97d1b2955208282bc64291750ad1d1aff906a800e5a86814b8db9",
+      "bytes": 18810,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00094_MouseLockController.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.MouseLockController",
+      "class_name": "ModuleScript",
+      "sha256": "e5da6992ae8e70e4f84242e79e110f961e936fe2a81670434770e94a0e74c1a6",
+      "bytes": 41471,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00095_OrbitalCamera.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.OrbitalCamera",
+      "class_name": "ModuleScript",
+      "sha256": "0dfedbbab6b5cfe98bec987e0f61d4cbf4085d75e0709c05fd16e285564144be",
+      "bytes": 55102,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00096_Poppercam.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.Poppercam",
+      "class_name": "ModuleScript",
+      "sha256": "569a0f3d2fb2a5c5599ffc513342a46622187767605a5c28165da3c8489149be",
+      "bytes": 26395,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00097_TransparencyController.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.TransparencyController",
+      "class_name": "ModuleScript",
+      "sha256": "d472071c7de762f94e2a0e13e89fac3a241566b85783f83d0f344e1b09d58eb6",
+      "bytes": 47780,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00098_VRBaseCamera.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.VRBaseCamera",
+      "class_name": "ModuleScript",
+      "sha256": "90aed3e2fceb0444c09b69bbbd08d63f21a9f58d8705e617301b0a431da593e2",
+      "bytes": 68992,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00099_VRCamera.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.VRCamera",
+      "class_name": "ModuleScript",
+      "sha256": "4d54f2692e3b7784a4f879eb8ccc52dc63c017916d33e7cf669889c7e64a7924",
+      "bytes": 85045,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00100_VRCameraTeleportDetector.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.VRCameraTeleportDetector",
+      "class_name": "ModuleScript",
+      "sha256": "17b2385051890e4bf2f02248cc63fc04961ee00d63ef4fea27b00b396f32c9fb",
+      "bytes": 1567,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00101_VRVehicleCamera.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.VRVehicleCamera",
+      "class_name": "ModuleScript",
+      "sha256": "9499020793913be398d2fc7d302c12e7bbf585d3d20ceb51ac0502a713d9e9d1",
+      "bytes": 68417,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00102_VehicleCamera.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.VehicleCamera",
+      "class_name": "ModuleScript",
+      "sha256": "1068676ce6d9a042a78f7828594eb82bedd81a68cbad1507c3cbbce608ca16c7",
+      "bytes": 38998,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00103_VehicleCameraConfig.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.VehicleCamera.VehicleCameraConfig",
+      "class_name": "ModuleScript",
+      "sha256": "9efab57e18c8502c933a030daeb13267e36940d3689abd44e7b7e476da193f27",
+      "bytes": 741,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00104_VehicleCameraCore.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.VehicleCamera.VehicleCameraCore",
+      "class_name": "ModuleScript",
+      "sha256": "4e03c3b23987c30e030ff1eb688add88e39e541641dc446aad6866a22ae91c1a",
+      "bytes": 41509,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00105_ZoomController.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.ZoomController",
+      "class_name": "ModuleScript",
+      "sha256": "8b1117f490bb0d9d02a35ca23801bf811c781051dd2e9156062cd674315b3b7a",
+      "bytes": 20639,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00106_Popper.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CameraModule.ZoomController.Popper",
+      "class_name": "ModuleScript",
+      "sha256": "6bc572bcc1a64a31e87362da64f775d0580e18456d539c442318ed85b3c10442",
+      "bytes": 107051,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00107_CameraWrapper.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CommonUtils.CameraWrapper",
+      "class_name": "ModuleScript",
+      "sha256": "12b75c80da044f2a7f2b63e1d6858177442efcc124ba391e8794119577b6ab99",
+      "bytes": 14645,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00108_CharacterUtil.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CommonUtils.CharacterUtil",
+      "class_name": "ModuleScript",
+      "sha256": "0f13ec60431ead5f053a88b5cff88ee5266cb072cc3055e603839a1a87e1817e",
+      "bytes": 26379,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00109_ConnectionUtil.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CommonUtils.ConnectionUtil",
+      "class_name": "ModuleScript",
+      "sha256": "df51085cfaf4f1f74448d279f64c5e50e7208c246bcdcc66d885d75893c88dac",
+      "bytes": 3387,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00110_FlagUtil.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.CommonUtils.FlagUtil",
+      "class_name": "ModuleScript",
+      "sha256": "fe1ead445fb6052cb4777fccd1dcd8542a69503fc0b581845a81f5e77c1f2bdc",
+      "bytes": 909,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00111_ControlModule.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.ControlModule",
+      "class_name": "ModuleScript",
+      "sha256": "c75c908dd9caffd02c174dc739fc36df0ae9bf1f1752855970314c8a604415ca",
+      "bytes": 135239,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00112_AvatarAbilitiesInterface.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.ControlModule.AvatarAbilitiesInterface",
+      "class_name": "ModuleScript",
+      "sha256": "f9f724b96e034eaa7fd2772daf4099be42533ca8b975b2b5f77dfd22866b3f16",
+      "bytes": 16991,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00113_BaseCharacterController.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.ControlModule.BaseCharacterController",
+      "class_name": "ModuleScript",
+      "sha256": "5c1d50be6c131affa39a68ec6428d36779308d17b99c3499bd8f8daaa8dc0119",
+      "bytes": 2668,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00114_ClickToMoveController.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.ControlModule.ClickToMoveController",
+      "class_name": "ModuleScript",
+      "sha256": "ef3f1ecec7f20b5cd74365d052f66422603bee284f1cde2838a8951d2b2401b7",
+      "bytes": 162984,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00115_ClickToMoveDisplay.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.ControlModule.ClickToMoveDisplay",
+      "class_name": "ModuleScript",
+      "sha256": "cf7e1bc7d734a1085f09d8b34c953869d0dfd77e680e4e1da9d4280bba993a1d",
+      "bytes": 99484,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00116_DynamicThumbstick.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.ControlModule.DynamicThumbstick",
+      "class_name": "ModuleScript",
+      "sha256": "f005c1734aae826640ab721b020190b4918825c4b0d4401e942af725979da41a",
+      "bytes": 164575,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00117_Gamepad.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.ControlModule.Gamepad",
+      "class_name": "ModuleScript",
+      "sha256": "4e219162b44e8ae9d5e61a02be978450447f9e6295d0e6c0dd7b802e406caa0a",
+      "bytes": 46851,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00118_Keyboard.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.ControlModule.Keyboard",
+      "class_name": "ModuleScript",
+      "sha256": "68b05387923b102014eaea8a394d5c1919ad88f837b15883e8353f3ae7bdb9ed",
+      "bytes": 35119,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00119_PathDisplay.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.ControlModule.PathDisplay",
+      "class_name": "ModuleScript",
+      "sha256": "be60dd34ea73619fe9477f646634d30f4c9e44c246091acc394244e002001422",
+      "bytes": 30007,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00120_TouchJump.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.ControlModule.TouchJump",
+      "class_name": "ModuleScript",
+      "sha256": "55195f060fe6dc9c597b08052d283eee02e792dfe353939148ac0c3a5fc5fb65",
+      "bytes": 58564,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00121_TouchThumbstick.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.ControlModule.TouchThumbstick",
+      "class_name": "ModuleScript",
+      "sha256": "f6f31f150ced5d09aa0f3d2b96ce86599d630937afb198bda23e112616bbd4f8",
+      "bytes": 72807,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00122_VRNavigation.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.ControlModule.VRNavigation",
+      "class_name": "ModuleScript",
+      "sha256": "68dfa13104d05b5fe0cb2681aa1e9dc3c7391f3f4ea283c01ae7ac810c066aac",
+      "bytes": 92407,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00123_VehicleController.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerModule.ControlModule.VehicleController",
+      "class_name": "ModuleScript",
+      "sha256": "7edf84e088614d6ab6cfd2cd9edb019defc1f32f59b5fe5ad3bbb940951fcf4e",
+      "bytes": 31838,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00124_PlayerScriptsLoader.client.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.PlayerScriptsLoader",
+      "class_name": "LocalScript",
+      "sha256": "303c4a8f8f4681885a8f068124ca8300193d447994c4ce6667e84baf8336d613",
+      "bytes": 356,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00125_RbxCharacterSounds.client.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.RbxCharacterSounds",
+      "class_name": "LocalScript",
+      "sha256": "2551ec4b5af0aa7b6e3dc8c61cb67ff2eb93a281e10592f52f04510db0c28c86",
+      "bytes": 118889,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00126_AtomicBinding.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.RbxCharacterSounds.AtomicBinding",
+      "class_name": "ModuleScript",
+      "sha256": "87f9832f9929c83e8870350f9cf3f338b634cbb6f16a5e66cd570dee7bfe7cea",
+      "bytes": 52165,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00127_ResetCharacterOff.client.luau",
+      "path": "Mapa-1.Players.WeeSim.PlayerScripts.ResetCharacterOff",
+      "class_name": "LocalScript",
+      "sha256": "bd8a10cefa444dc517239a56adec31eea2b10470bc973945cb827d5dbc362433",
+      "bytes": 866,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00128_AchievementsInfo.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.AchievementsInfo",
+      "class_name": "ModuleScript",
+      "sha256": "14d2b627de201008bc5e4f0a1db39cde4c35c0f2827b902e89125890763155de",
+      "bytes": 81481,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00129_BalanceRules.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.BalanceRules",
+      "class_name": "ModuleScript",
+      "sha256": "11d41d6ad13deeb517cd5072eba48edc751f0f4226187244d0091f62dfba7293",
+      "bytes": 98249,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00130_CompletionRewardsInfo.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.CompletionRewardsInfo",
+      "class_name": "ModuleScript",
+      "sha256": "6d6682515fe0345912c0a8abc81a39535b3937b5322d15db49fbc52e154a5068",
+      "bytes": 46963,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00131_EmitterRate.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.EmitterRate",
+      "class_name": "ModuleScript",
+      "sha256": "7679ed81af9862b4b269d98617396dafc7963da68d56a045862c7fcc16e9e32d",
+      "bytes": 31397,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00132_EndStats.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.EndStats",
+      "class_name": "ModuleScript",
+      "sha256": "777497ff96fc3eb98898a02eef3fdef9133b9573a145cbb073e9eff416c231f3",
+      "bytes": 2984,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00133_EvolutionsInfo.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.EvolutionsInfo",
+      "class_name": "ModuleScript",
+      "sha256": "51f7cab3f2543885da89747e09cb2025605f6856c64122e146c8aa2041cd64b6",
+      "bytes": 27315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00134_FxLimiter.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.FxLimiter",
+      "class_name": "ModuleScript",
+      "sha256": "4ad30943cfed3899dddd41247b26ded74ffeb88fec29b40187949b075bd2a2d7",
+      "bytes": 12526,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00135_GameIds.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.GameIds",
+      "class_name": "ModuleScript",
+      "sha256": "5d0c8b0c319da845da111d916920735c44ca97f809b9aec447c1d2e311094ab8",
+      "bytes": 11024,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00136_GameSpeed.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.GameSpeed",
+      "class_name": "ModuleScript",
+      "sha256": "d993fbdbbb2d7c0ecc10ad8f0a052e537e95f7efb07465ee27c51ec9b0a67fbe",
+      "bytes": 29520,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00137_GamepassesInfo.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.GamepassesInfo",
+      "class_name": "ModuleScript",
+      "sha256": "00571ee1fa743bb5e1fd726651de1fa4ec387d6e953764092577f8f3f4ba8235",
+      "bytes": 23773,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00138_Attribute.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Attribute",
+      "class_name": "ModuleScript",
+      "sha256": "8a9612ee111d86add488b0db316e0cffcb917621e53a4ab9d97728ba345d010a",
+      "bytes": 8188,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00139_Caption.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Elements.Caption",
+      "class_name": "ModuleScript",
+      "sha256": "47f1f470e77e802b916af2c995f021609e628013898a5178dae38d09c360e368",
+      "bytes": 89419,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00140_Container.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Elements.Container",
+      "class_name": "ModuleScript",
+      "sha256": "1f0dc189a14f5b3c21416ad8518e5caff08b5e551ed98a722a1d6051cf4eae80",
+      "bytes": 63574,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00141_Indicator.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Elements.Indicator",
+      "class_name": "ModuleScript",
+      "sha256": "3d6874d00009d59ebb938ac4d13ebbd4db86a2badb08c713ecd59da0117869b4",
+      "bytes": 21973,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00142_Notice.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Elements.Notice",
+      "class_name": "ModuleScript",
+      "sha256": "f0c84ec2c73e58482a8caf4108fd180ff6b040d6e7100f36aefe1d3106a5c2c0",
+      "bytes": 26752,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00143_Selection.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Elements.Selection",
+      "class_name": "ModuleScript",
+      "sha256": "64fd332b338c22626ecafbe43a4c34ee9bc9731c3e3fb110fd414f4c88756a6f",
+      "bytes": 9341,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00144_Widget.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Elements.Widget",
+      "class_name": "ModuleScript",
+      "sha256": "3b6b9629a2cc505858c2b2113cf91adae7ad68c87e0ba4e3d63f0686a356d530",
+      "bytes": 123936,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00145_Gamepad.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Features.Gamepad",
+      "class_name": "ModuleScript",
+      "sha256": "f56363f3486587077a7d52dfceafbc8f34836bc37e4b4efa975756f9ed44abbf",
+      "bytes": 46655,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00146_Overflow.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Features.Overflow",
+      "class_name": "ModuleScript",
+      "sha256": "23b34f697500d9fc7accc1d855fcd5646226d322394e554069f4f6df207c99a0",
+      "bytes": 80719,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00147_Themes.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Features.Themes",
+      "class_name": "ModuleScript",
+      "sha256": "a11ea2450e984f324c8351c24808fa01aad0a21e529408c416fdd2b4b96da5a9",
+      "bytes": 124935,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00148_Classic.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Features.Themes.Classic",
+      "class_name": "ModuleScript",
+      "sha256": "1fe3a35a2741df8ea33c129573bd6d81a17245210b7cc6eb8d913b756718ac2e",
+      "bytes": 6452,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00149_Default.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Features.Themes.Default",
+      "class_name": "ModuleScript",
+      "sha256": "85849a10b2e6629f92eace8def3057fd6c10b8fe5b4206ea6bc70a99cf16548d",
+      "bytes": 15431,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00150_GoodSignal.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Packages.GoodSignal",
+      "class_name": "ModuleScript",
+      "sha256": "ef01f54a7ce32b79e41a74cea3915aa92e80c24154bd39b0a0a8c3c8494ea6fa",
+      "bytes": 25029,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00151_Janitor.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Packages.Janitor",
+      "class_name": "ModuleScript",
+      "sha256": "2fb48888acdb97ae1b0ba0fdef0491993b90fdf447a4632bfe40e6eb6cd3ce7a",
+      "bytes": 72603,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00152_Reference.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Reference",
+      "class_name": "ModuleScript",
+      "sha256": "7006a3cfb30c0bfc38eb9c34ecf3455727e7b88c119e42842c3227301a252717",
+      "bytes": 2018,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00153_Types.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Types",
+      "class_name": "ModuleScript",
+      "sha256": "f842c2626e9774c8ef897ee840557a6f94843f46d64f5cad9f5bfc87de450375",
+      "bytes": 145,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00154_Utility.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.Utility",
+      "class_name": "ModuleScript",
+      "sha256": "378ce37a4de74db59d7b3436f8ac47a3000d75a902ce97a41b622fdc7a9c6317",
+      "bytes": 157759,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00155_VERSION.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.Icon.VERSION",
+      "class_name": "ModuleScript",
+      "sha256": "4c8aa1d760cdff251d35ed6c8d6a2998ce5a66ba4a21419fb4e166d209a771b5",
+      "bytes": 2980,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00156_ItemsInfo.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.ItemsInfo",
+      "class_name": "ModuleScript",
+      "sha256": "2c6580676fd9f4625a1e1c2f4b2bf45ce78e2d334ec964889e4885684171e998",
+      "bytes": 15908,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00157_LvlGradientsInfo.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.LvlGradientsInfo",
+      "class_name": "ModuleScript",
+      "sha256": "b7e87bdfdcf0391d9eb56e5825e74ae7205749f5bebcc3b80b13958e2680195f",
+      "bytes": 31443,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00158_MapUnlocksInfo.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.MapUnlocksInfo",
+      "class_name": "ModuleScript",
+      "sha256": "8f51c1a3e5f0bf9a4d0acd261077c0215281b5b976f9c092ae5900f439cfd2a8",
+      "bytes": 34558,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00159_MikoModule.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.MikoModule",
+      "class_name": "ModuleScript",
+      "sha256": "55440072c2d37ec2f97501bb288b4eaba42b9d2dcc5ca5457a0d287f302e7f1f",
+      "bytes": 320948,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00160_ModifiersInfo.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.ModifiersInfo",
+      "class_name": "ModuleScript",
+      "sha256": "63b578bb779e717d93b89e51d99997dcc900301b66e5ad28527e8a3153cc6b90",
+      "bytes": 7804,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00161_MusicManager.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.MusicManager",
+      "class_name": "ModuleScript",
+      "sha256": "3d366c4b0df9eff70b06351c1722e54f26f1700a9463a7a8db6b61ac9f8093ba",
+      "bytes": 4436,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00162_NightmareModifiersInfo.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.NightmareModifiersInfo",
+      "class_name": "ModuleScript",
+      "sha256": "c21c412ba722a5b34f2e0b81158831e7f0915de07332b14dc1c3475191452123",
+      "bytes": 6092,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00163_ReverseTDModule.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.ReverseTDModule",
+      "class_name": "ModuleScript",
+      "sha256": "13ee90b48dca48297c2942f178257fa7276da80562476f7a3239a7d835bf7884",
+      "bytes": 90132,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00164_SettingsInfo.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.SettingsInfo",
+      "class_name": "ModuleScript",
+      "sha256": "ad111b555d97481840f2957cb942e02e0fb981e1f9d147d39ee4dacf40dc73d2",
+      "bytes": 37857,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00165_SkillTreeInfo.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.SkillTreeInfo",
+      "class_name": "ModuleScript",
+      "sha256": "5b2c37116eef9fd1d4892c7b0f3a79ec899f24240ef58c2dbc37ecb6cac8b83e",
+      "bytes": 50761,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00166_SoulJarVisual.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.SoulJarVisual",
+      "class_name": "ModuleScript",
+      "sha256": "e5a7263647c4f6bc2251568a9e356fb8032d2d20001b7d33889f0a02a7c3374d",
+      "bytes": 21102,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00167_SpotlightUI.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.SpotlightUI",
+      "class_name": "ModuleScript",
+      "sha256": "db51eba4882fc85793adbf869ccf560494bac3856d3060c43a67f56507829bd2",
+      "bytes": 106851,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00168_GoodSignal.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.SpotlightUI.Packages.GoodSignal",
+      "class_name": "ModuleScript",
+      "sha256": "ef01f54a7ce32b79e41a74cea3915aa92e80c24154bd39b0a0a8c3c8494ea6fa",
+      "bytes": 25029,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00169_Janitor.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.SpotlightUI.Packages.Janitor",
+      "class_name": "ModuleScript",
+      "sha256": "2fb48888acdb97ae1b0ba0fdef0491993b90fdf447a4632bfe40e6eb6cd3ce7a",
+      "bytes": 72603,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00170_Types.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.SpotlightUI.Types",
+      "class_name": "ModuleScript",
+      "sha256": "f842c2626e9774c8ef897ee840557a6f94843f46d64f5cad9f5bfc87de450375",
+      "bytes": 145,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00171_TitlesInfo.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.TitlesInfo",
+      "class_name": "ModuleScript",
+      "sha256": "f7eebfb3088f66e8318ae159007d53d2af52f3c7db3a9ccb0331631812706088",
+      "bytes": 56485,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00172_TowerStats.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.TowerStats",
+      "class_name": "ModuleScript",
+      "sha256": "3e872e752cd491ca8670ac73732306100117227799f4b0ded150573319eaeaad",
+      "bytes": 37224,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00173_TweenModule.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.TweenModule",
+      "class_name": "ModuleScript",
+      "sha256": "1b7a8adb02f9fe8f51c57cc9119f820637b437f886ff5de55b855d1a15548f77",
+      "bytes": 1248,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00174_UndeadSpecialVfx.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.UndeadSpecialVfx",
+      "class_name": "ModuleScript",
+      "sha256": "8cbfd7c3257e4c55dcfeed5b109f4fccc469624e2a0b347754dc6ee295512dad",
+      "bytes": 110456,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00175_UnitStats.luau",
+      "path": "Mapa-1.ReplicatedStorage.Modules.UnitStats",
+      "class_name": "ModuleScript",
+      "sha256": "639673bde483054ded59a61c16eb3388e8c14086deadd35645d727d4a0800d38",
+      "bytes": 145668,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00176_SecondLifeFx.luau",
+      "path": "Mapa-1.ReplicatedStorage.UndeadTowersFx.SecondLifeFx",
+      "class_name": "ModuleScript",
+      "sha256": "17c800d050ddb3c9480d81176ab9bd3eb5ac2ba4ff870c29ca1eecc8310a42f2",
+      "bytes": 84342,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00177_Animate.client.luau",
+      "path": "Mapa-1.ReplicatedStorage.UnitModels.Archer.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00178_Animate.client.luau",
+      "path": "Mapa-1.ReplicatedStorage.UnitModels.Barb.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00179_Animate.client.luau",
+      "path": "Mapa-1.ReplicatedStorage.UnitModels.Bass Booster.Animate",
+      "class_name": "LocalScript",
+      "sha256": "a370fe9aba3380bd18d775db78b2fc5b8f2faacdbee9ad7b6eef1b4ea9f3c1d0",
+      "bytes": 111638,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00180_Animate.client.luau",
+      "path": "Mapa-1.ReplicatedStorage.UnitModels.Crimson Cultist.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00181_Animate.client.luau",
+      "path": "Mapa-1.ReplicatedStorage.UnitModels.EssenceCultist.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00182_Animate.client.luau",
+      "path": "Mapa-1.ReplicatedStorage.UnitModels.Frost Bound.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00183_Animate.client.luau",
+      "path": "Mapa-1.ReplicatedStorage.UnitModels.Knight.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00184_Animate.client.luau",
+      "path": "Mapa-1.ReplicatedStorage.UnitModels.Mummy.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00185_Animate.client.luau",
+      "path": "Mapa-1.ReplicatedStorage.UnitModels.Snowy Squad.Characters.Main.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00186_Animate.client.luau",
+      "path": "Mapa-1.ReplicatedStorage.UnitModels.Sun Priest.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00187_Animate.client.luau",
+      "path": "Mapa-1.ReplicatedStorage.UnitModels.Urn Keeper.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00188_Animate.client.luau",
+      "path": "Mapa-1.ReplicatedStorage.UnitModels.Winter's Edge.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00189_LoadingScript.client.luau",
+      "path": "Mapa-1.StarterGui.LoadingGui.MainFrame.LoadingScript",
+      "class_name": "LocalScript",
+      "sha256": "099b93fb99732446d04d918a7a526ef42371eec2a2f59ef63684558586dbace8",
+      "bytes": 114720,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00190_AutoSpawnSlotsLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.AutoSpawnSlotsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "c045086da4d286454632b59890c1ddc8accf3220edb28c9dc08dce6328c9bf6b",
+      "bytes": 28053,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00191_BigEffectsLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.BigEffectsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "6ed694be7331efa9fa1c2ceb3934f9292b3747008a79a31fc22d3c39a5cd3a32",
+      "bytes": 2490,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00192_BlackholePullLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.BlackholePullLocal",
+      "class_name": "ModuleScript",
+      "sha256": "357a0897f511e37ddc58b38bd90d2789f8071da9df7be6a04d2ec66b22c9ef23",
+      "bytes": 42137,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00193_BossSecondPhaseLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.BossSecondPhaseLocal",
+      "class_name": "ModuleScript",
+      "sha256": "75367eb3deee0f205a16046cea0d4dd781229018dadd11bd29c9f1ea157a372b",
+      "bytes": 115401,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00194_CatchFallingPlayer.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.CatchFallingPlayer",
+      "class_name": "ModuleScript",
+      "sha256": "d82ef36476c386539423919f0214739ea8f8b4ba1d276334c2cacaaabc03070a",
+      "bytes": 25991,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00195_ChatTags.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.ChatTags",
+      "class_name": "ModuleScript",
+      "sha256": "8d6890fd8e854d4181620c9bf54e45e427649b7630686c059c89cc293102e6c8",
+      "bytes": 30283,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00196_ClickOutsideCloseLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.ClickOutsideCloseLocal",
+      "class_name": "ModuleScript",
+      "sha256": "57d1bf218c3846c4d0ce8185ec5723622ef1fbc49b464baed5f340e0612bad70",
+      "bytes": 39206,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00197_CooldownVisualsLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.CooldownVisualsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "d3bc679cc58b1460dc1af5c42b0e931737bb6d791cc1e4efa6056901de6d7cf1",
+      "bytes": 103577,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00198_CrimsonBarrierLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.CrimsonBarrierLocal",
+      "class_name": "ModuleScript",
+      "sha256": "9a9827ae183e694f6e231336291867c5f8826d7f2fb195093678c6e9e09d1802",
+      "bytes": 133962,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00199_DevBillboardLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.DevBillboardLocal",
+      "class_name": "ModuleScript",
+      "sha256": "dfdeb939473f6dbd1ab1285e463174a840102ef91cb9709c4ebb2dab6ab1b08c",
+      "bytes": 12229,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-002/00200_DeviceIconsHandler.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.DeviceIconsHandler",
+      "class_name": "ModuleScript",
+      "sha256": "ac4fd60e3a71d709c8d62c50003caa7c21e625b8a2e9c39fce96e93299fc4726",
+      "bytes": 45935,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00201_EffectsLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.EffectsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "5478b6c8112e8cf3a28456e6eb596cc51a19b3d289bd1694805328170e49ec96",
+      "bytes": 11372,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00202_EvoRainbowLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.EvoRainbowLocal",
+      "class_name": "ModuleScript",
+      "sha256": "6ee12a93f51a7fe884caa091fb9e9470fa3fd800de20cb94e4a75d1447cc595c",
+      "bytes": 36405,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00203_GamepadNavigationLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.GamepadNavigationLocal",
+      "class_name": "ModuleScript",
+      "sha256": "e99322b73a323697ac7fef644d7dc2b7b1b3fb05b52856c2bac9dd1448757a0c",
+      "bytes": 129285,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00204_ActiveModifiers.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.ActiveModifiers",
+      "class_name": "ModuleScript",
+      "sha256": "e31b71708d30cbf092896636d5d7e2698f6b38999c107820c52af95ac90cbd9f",
+      "bytes": 143572,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00205_AdminPanelLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.AdminPanelLocal",
+      "class_name": "ModuleScript",
+      "sha256": "18cdab155b5e9b0a83d014b2fe596178287ad6960eaaa2428e6f2f97c8d3f360",
+      "bytes": 105487,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00206_Announcements.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.Announcements",
+      "class_name": "ModuleScript",
+      "sha256": "de37c69d7f4da1b25372b3532ff5a9f4b44a047be39fff0b66c4b202aab0b43c",
+      "bytes": 17185,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00207_Bob.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.Bob",
+      "class_name": "ModuleScript",
+      "sha256": "ff3d2784cd775d704679c472fafefa67e0d51cac07f40de247d8b7bb10eaf696",
+      "bytes": 88470,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00208_AllDialogues.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.Bob.AllDialogues",
+      "class_name": "ModuleScript",
+      "sha256": "1a1ea15dccdc8af6b8d75edd28be315fb62b7be6161dca9e9d79b99f57601ccd",
+      "bytes": 18696,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00209_UISpotlightsModule.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.Bob.UISpotlightsModule",
+      "class_name": "ModuleScript",
+      "sha256": "e79c1c3c04ce7a504465ae9935e31b7fd1caa8a488e3581c19cdac6ee794493a",
+      "bytes": 16064,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00210_CmdLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.CmdLocal",
+      "class_name": "ModuleScript",
+      "sha256": "3f7ecda709f4683028e6f4852c501a3c412d16ac6e867037855caec443e407de",
+      "bytes": 86322,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00211_Descriptions.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.Descriptions",
+      "class_name": "ModuleScript",
+      "sha256": "b2e204281b9504702927ed4725f1e241bdf3a419a39430a6865db8259714023b",
+      "bytes": 44176,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00212_EndlessLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.EndlessLocal",
+      "class_name": "ModuleScript",
+      "sha256": "ff54603fd862dc6919223e3d0a28785c16b515b30d628420956fdfdc489186bf",
+      "bytes": 121083,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00213_EnergyGui.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.EnergyGui",
+      "class_name": "ModuleScript",
+      "sha256": "d148d143f3595375b81af03a7b57b2dfda7de1e0169a0e97f9e0d395cafc8f3a",
+      "bytes": 46542,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00214_EquipSlotsLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.EquipSlotsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "26a5e7837de7f964a38f7092f3ad9f19267359a0e3becd852c67a9f7ec76ae70",
+      "bytes": 39645,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00215_GlobalAnnouncementLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.GlobalAnnouncementLocal",
+      "class_name": "ModuleScript",
+      "sha256": "e9e84a5a79d9d3013afca3f986f93d850a409cae5d39de6de9fef66eabce8b05",
+      "bytes": 170031,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00216_InfosHandler.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.InfosHandler",
+      "class_name": "ModuleScript",
+      "sha256": "3413d3ed25bba3e9e28fd0ddf0c5c08a232e72f9f8e411b7bf45aaecc4b2781a",
+      "bytes": 44487,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00217_InvasionGui_Waves.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.InvasionGui/Waves",
+      "class_name": "ModuleScript",
+      "sha256": "f02a3ca079ca36cf467b36eee2e82f76832d6e8324913c55dddd8f5a70165831",
+      "bytes": 131067,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00218_Inventory.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.Inventory",
+      "class_name": "ModuleScript",
+      "sha256": "338880f157ff5188cbd1acd92e3218b39f5b626b7888b0a90d0fac796a1b022e",
+      "bytes": 287730,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00219_LoadoutsLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.LoadoutsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "3c603de5da40130e0ec60766a52c6ffbea7308ab4f2619987d104688033a173b",
+      "bytes": 85942,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00220_Main.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.Main",
+      "class_name": "ModuleScript",
+      "sha256": "6048ec8bc2de270ebb01854d7dec5adf8d09d2291ad440cc882d509855c3f37a",
+      "bytes": 97771,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00221_MerchantLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.MerchantLocal",
+      "class_name": "ModuleScript",
+      "sha256": "3517f34ccd1795e03a97ff9ce46f0786f8ccf5f34a4f9fa77d214a2a76d3f5c2",
+      "bytes": 303312,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00222_MerchantStatsLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.MerchantStatsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "44e6ba5f48446ae7fb87f30541e177bf3563aa7eb5405bbe760dea421e1b6f54",
+      "bytes": 52499,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00223_NightmareModifierLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.NightmareModifierLocal",
+      "class_name": "ModuleScript",
+      "sha256": "48e3d13d67743b0aad214d5c99a9bffd63874b5c49ad555b00f4fa5cb4face44",
+      "bytes": 58944,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00224_Notifications.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.Notifications",
+      "class_name": "ModuleScript",
+      "sha256": "3def9ad5e47723e4f896a25d0b7f131ef59b9666e0bb95b0828578927f13b697",
+      "bytes": 75066,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00225_OvertimeWarningLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.OvertimeWarningLocal",
+      "class_name": "ModuleScript",
+      "sha256": "57c86f6dc090f0c36140418bb0ae2fa318ef78bf805effefa53df96194a1baae",
+      "bytes": 81139,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00226_PlayerListLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.PlayerListLocal",
+      "class_name": "ModuleScript",
+      "sha256": "7b660d70fc8b7f3509ddad824295c0502e1b24786e7935aa6538718c831bee73",
+      "bytes": 169349,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00227_PotionsLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.PotionsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "2cd6d644e9f37771c874103fa4c134543930c67ff61e6cd2eb706282d32fce1f",
+      "bytes": 77236,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00228_Ready.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.Ready",
+      "class_name": "ModuleScript",
+      "sha256": "3456b110b0aa4e40582cd11232d9500ad121813086659902855620e97979f7f6",
+      "bytes": 50702,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00229_ResultsGui.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.ResultsGui",
+      "class_name": "ModuleScript",
+      "sha256": "29bc7acd083b23c84eae173d4a8cbba8d115709f43035896d4d54f55249def32",
+      "bytes": 170398,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00230_Settings.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.Settings",
+      "class_name": "ModuleScript",
+      "sha256": "974ff6b4e8c88401f67e26c2645c911bb36883b7d11e18a1e71ffc371bef4769",
+      "bytes": 97082,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00231_SpawnUnitsLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.SpawnUnitsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "3da5596999c73bb7ecab947239eafa6e0e77643dbe6223c389df3a88624fcffd",
+      "bytes": 530897,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00232_TimeSpeedLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.TimeSpeedLocal",
+      "class_name": "ModuleScript",
+      "sha256": "a4f10ede39a0743aea1ac7a920c65d7310301373dbc7c731974666016c7bf757",
+      "bytes": 86588,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00233_TitleUnlockedLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.TitleUnlockedLocal",
+      "class_name": "ModuleScript",
+      "sha256": "0904389f506e9950f131223e43b17ada298e31f95c8d5acbeef01e71ad83fc99",
+      "bytes": 61745,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00234_Titles.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.Titles",
+      "class_name": "ModuleScript",
+      "sha256": "a878aab3a92df11d8e15de19dcd7b9c3f4d10f81531292bca81e0c132a00969a",
+      "bytes": 110333,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00235_UnitDescFrame.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.UnitDescFrame",
+      "class_name": "ModuleScript",
+      "sha256": "8983f9dfef5c3d251ca8ab404e20f407efb5f6be8c047de7dca68452a8a9e1f2",
+      "bytes": 105569,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00236_Units.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.Units",
+      "class_name": "ModuleScript",
+      "sha256": "fd874255ab0fab120f4a3cfcf26c81d7d3c913e91d2a9624817eb6374f9cb4e5",
+      "bytes": 322189,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00237_WorkLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.Gui.WorkLocal",
+      "class_name": "ModuleScript",
+      "sha256": "937eae038239a51d42af99320b1e7fac6cb0cbb2afe494a1ec3631a515ffe997",
+      "bytes": 20390,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00238_HijackedTowersLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.HijackedTowersLocal",
+      "class_name": "ModuleScript",
+      "sha256": "a98d6b624752740906d258b3025055f0884220bb32b39154b39035a1e64dd7c1",
+      "bytes": 82576,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00239_LvlStyleLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.LvlStyleLocal",
+      "class_name": "ModuleScript",
+      "sha256": "00175993f4b45db435c1c4c7a267a69887879106cefe1c400ae258bc3cdd6490",
+      "bytes": 419572,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00240_MaxedUnitVfxLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.MaxedUnitVfxLocal",
+      "class_name": "ModuleScript",
+      "sha256": "ac2508496e213ae4243507e02d371dd809d7f2a3598394cecae3238d53f61a7e",
+      "bytes": 24804,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00241_MerchantBillboardLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.MerchantBillboardLocal",
+      "class_name": "ModuleScript",
+      "sha256": "8fb27a6a53e96b519f04bdf16013c84395e37f27692a608cd23f9e5b06292c54",
+      "bytes": 45774,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00242_MerchantVisitLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.MerchantVisitLocal",
+      "class_name": "ModuleScript",
+      "sha256": "ad723d8961bade9cef30e06b52092cf0b786ab18d0eeb50b1f3f31c12ab38e26",
+      "bytes": 82789,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00243_MobileGuiScaleLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.MobileGuiScaleLocal",
+      "class_name": "ModuleScript",
+      "sha256": "c20eba4a547b290f4f8109facc7d2fde3ba5192341a20242b57c3f55447cd63c",
+      "bytes": 105482,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00244_MovementGuardLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.MovementGuardLocal",
+      "class_name": "ModuleScript",
+      "sha256": "a81fc1c8aa608bd90b4523cb1e3edc92ed5c85beeeeac79b7b216c700820ab20",
+      "bytes": 116735,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00245_NightModeLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.NightModeLocal",
+      "class_name": "ModuleScript",
+      "sha256": "abb520e764e5aabe72c5363b7d32ab90124b0d0cc4fbb603f4a3c1ee85476078",
+      "bytes": 172088,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00246_OnHitAoeVfxLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.OnHitAoeVfxLocal",
+      "class_name": "ModuleScript",
+      "sha256": "e5f67f4d0ce76f158c71f4db3546a33e7cf683d3888ff99b93c20b5004277e14",
+      "bytes": 26176,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00247_PhotoModeLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.PhotoModeLocal",
+      "class_name": "ModuleScript",
+      "sha256": "2b4b780b44c74510e2a8a1868a83af8c641e6f23a973b6064bddb6d4eecb565f",
+      "bytes": 162271,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00248_RunesFollow.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.RunesFollow",
+      "class_name": "ModuleScript",
+      "sha256": "2cca5ab7d8a14471b6fa965aa248428d83cedb6399964250dc8509c483fccbc8",
+      "bytes": 51915,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00249_SettingsApplyLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.SettingsApplyLocal",
+      "class_name": "ModuleScript",
+      "sha256": "afb4cecc9a167d5e0d320d0b78e64f5e3051b994162df8c97228150f9ea70f41",
+      "bytes": 94813,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00250_SfxStackLimiterLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.SfxStackLimiterLocal",
+      "class_name": "ModuleScript",
+      "sha256": "0889ae800799a36247f10b40ba2efde23eb9ad87e7944b8975e6c1778c3b258a",
+      "bytes": 62224,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00251_SkillTreeBatchLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.SkillTreeBatchLocal",
+      "class_name": "ModuleScript",
+      "sha256": "0e60113b809645ff1d7e670d3d3ad2100c672ac27b8fd49d2c7fe9db04018dc1",
+      "bytes": 169703,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00252_SkillTreeSlotsLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.SkillTreeSlotsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "e96f98a8a1ecdcbefdc122ad85092409680808e10efa4cc49ac664e1c45d63a8",
+      "bytes": 60533,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00253_SpinModelsLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.SpinModelsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "7251960ab9351ad5d15638a785bdcef5e537786ef0107f117958d709a3b0c003",
+      "bytes": 13309,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00254_TopbarGuisLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.TopbarGuisLocal",
+      "class_name": "ModuleScript",
+      "sha256": "2cead944dd88f13bed2c367120371cb9dfa97ec89db6608f1d607a7405311db0",
+      "bytes": 68540,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00255_TowerDesc.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.TowerDesc",
+      "class_name": "ModuleScript",
+      "sha256": "b883d518b1967acca2dfabe8fa5ba6f0730a94a4a6fce9e01f07d976876adb6a",
+      "bytes": 148749,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00256_TowersLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.TowersLocal",
+      "class_name": "ModuleScript",
+      "sha256": "50e3b588c87411978afd4fa9464b635821cfdbbf64a213affb9c355b9e847ec4",
+      "bytes": 318142,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00257_UiScaleLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.UiScaleLocal",
+      "class_name": "ModuleScript",
+      "sha256": "7b8b79363d1c35010536f1a1820bb1239f48aa27350d93204a51fbf1f9a27263",
+      "bytes": 71796,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00258_UndeadTowersLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.UndeadTowersLocal",
+      "class_name": "ModuleScript",
+      "sha256": "f553daddd5d6c397426f5352f9f5496eeb02767ce65d31b3f2fbdd11b46cbe21",
+      "bytes": 194504,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00259_UndeadUnitsLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.UndeadUnitsLocal",
+      "class_name": "ModuleScript",
+      "sha256": "324c4f801ae6c5f640d15e1d119f5dc957b758906c66272944e0f9fcdb8a9a66",
+      "bytes": 152066,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00260_UnitAbilitiesVfx.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.UnitAbilitiesVfx",
+      "class_name": "ModuleScript",
+      "sha256": "b5f679eca80757ce9b1ef410a413961ec9da09bd325cdc6452423ccda4f432c9",
+      "bytes": 114020,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00261_UnitChargeVfxLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.UnitChargeVfxLocal",
+      "class_name": "ModuleScript",
+      "sha256": "17aa066c96a0f28078646d70e8d541ade2cec63ebd3591dde81d14652a2ad089",
+      "bytes": 31518,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00262_UnitDescLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.UnitDescLocal",
+      "class_name": "ModuleScript",
+      "sha256": "834afff38f47d1a3da5637d634dbbac5d688d56966dd0eb6efb6a1760800930c",
+      "bytes": 147502,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00263_UnitLodLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.UnitLodLocal",
+      "class_name": "ModuleScript",
+      "sha256": "25ad2b481074e50bdc6bf61b343a39145f9694111c945ed84e39a75b484827e1",
+      "bytes": 137713,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00264_UnitRangeHoverLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.UnitRangeHoverLocal",
+      "class_name": "ModuleScript",
+      "sha256": "661b5e74afb03a338c2cfddd744395d717eeb87332b465b21fc0501b40afb9f5",
+      "bytes": 106491,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00265_UnitVfxBudgetLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.UnitVfxBudgetLocal",
+      "class_name": "ModuleScript",
+      "sha256": "8a36252bf24533425dfa4ec838bbd694ce2ef10975b931756fec0b78105c6695",
+      "bytes": 84329,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00266_UnitsVictoryFreezeLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.UnitsVictoryFreezeLocal",
+      "class_name": "ModuleScript",
+      "sha256": "d5280c5c986fb30da197ffe319d95572f120f4f32ae31de8a0a147c850459067",
+      "bytes": 32216,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00267_UnknownBroadcastLocal.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.UnknownBroadcastLocal",
+      "class_name": "ModuleScript",
+      "sha256": "389f3c45b28767080295e988d74105f64eedc42bd64e7932e13590e40c98bd77",
+      "bytes": 13918,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00268_ZoomInAndBlur.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ClientModules.ZoomInAndBlur",
+      "class_name": "ModuleScript",
+      "sha256": "f2d4c04102f1389c29273fdfd02d8def731937bdd320916d8cfae9e37db72aa4",
+      "bytes": 7606,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00269_Emitter2D.client.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.Emitter2D",
+      "class_name": "LocalScript",
+      "sha256": "0e605794a675f3c1a3a898e077897507e9d58fbecd1830fb7231868c9a96c67a",
+      "bytes": 33742,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00270_Emitter2D.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.Emitter2D.Emitter2D",
+      "class_name": "ModuleScript",
+      "sha256": "10503309f4f73d97e30a384b85cc67df7d0228bf54ec7c05bb3980540d968266",
+      "bytes": 184754,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00271_PlayerModule.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule",
+      "class_name": "ModuleScript",
+      "sha256": "f00e20ec5228c6f63f2650dca0ac6d25a2c796136949d266a6d4276da51b2ecc",
+      "bytes": 1887,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00272_CameraModule.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule",
+      "class_name": "ModuleScript",
+      "sha256": "a9fd1dce683b835058cb4a283a6078bd47a2bb830a332ac73698d6b9afdebcc5",
+      "bytes": 111175,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00273_BaseCamera.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.BaseCamera",
+      "class_name": "ModuleScript",
+      "sha256": "f5999038b44ffdb1cfd4343fcfed810c378cb2e53f80f27bd0ee2063c4b718de",
+      "bytes": 119873,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00274_BaseOcclusion.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.BaseOcclusion",
+      "class_name": "ModuleScript",
+      "sha256": "4e38a770f4c644813cefd2c152f2102e0c91c51ed70de8025de51d2a03cea230",
+      "bytes": 2777,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00275_CameraInput.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.CameraInput",
+      "class_name": "ModuleScript",
+      "sha256": "fd225ccf7bb9fcff9bd9b1be598f696840c2b771ff6b563852d5d617be75408d",
+      "bytes": 117256,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00276_CameraToggleStateController.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.CameraToggleStateController",
+      "class_name": "ModuleScript",
+      "sha256": "986af5769581e7124a4f46f84e122ddddc971590b411c3cacab39f1b96e74c73",
+      "bytes": 14827,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00277_CameraUI.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.CameraUI",
+      "class_name": "ModuleScript",
+      "sha256": "89f43c9236d3df31a8c757b3f5fb97380dec4209d8483afdb0729b4522cd5191",
+      "bytes": 1901,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00278_CameraUtils.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.CameraUtils",
+      "class_name": "ModuleScript",
+      "sha256": "689133a2f0caf9b2f8fd65834f244e5affd3e44983269be0853a131d61613fb8",
+      "bytes": 64690,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00279_ClassicCamera.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.ClassicCamera",
+      "class_name": "ModuleScript",
+      "sha256": "66e69dd3c02333f225705a2c910b47d8ade44f767bb1db8d5e84b179e58bbcd5",
+      "bytes": 42822,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00280_Invisicam.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.Invisicam",
+      "class_name": "ModuleScript",
+      "sha256": "19106199d1f4771c6d59a3ff8c00d357c47ce9ed5adad8ea0a784e055bbf3e77",
+      "bytes": 141686,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00281_LegacyCamera.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.LegacyCamera",
+      "class_name": "ModuleScript",
+      "sha256": "caae4a454ce97d1b2955208282bc64291750ad1d1aff906a800e5a86814b8db9",
+      "bytes": 18810,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00282_MouseLockController.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.MouseLockController",
+      "class_name": "ModuleScript",
+      "sha256": "e5da6992ae8e70e4f84242e79e110f961e936fe2a81670434770e94a0e74c1a6",
+      "bytes": 41471,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00283_OrbitalCamera.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.OrbitalCamera",
+      "class_name": "ModuleScript",
+      "sha256": "0dfedbbab6b5cfe98bec987e0f61d4cbf4085d75e0709c05fd16e285564144be",
+      "bytes": 55102,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00284_Poppercam.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.Poppercam",
+      "class_name": "ModuleScript",
+      "sha256": "569a0f3d2fb2a5c5599ffc513342a46622187767605a5c28165da3c8489149be",
+      "bytes": 26395,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00285_TransparencyController.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.TransparencyController",
+      "class_name": "ModuleScript",
+      "sha256": "d472071c7de762f94e2a0e13e89fac3a241566b85783f83d0f344e1b09d58eb6",
+      "bytes": 47780,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00286_VRBaseCamera.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VRBaseCamera",
+      "class_name": "ModuleScript",
+      "sha256": "90aed3e2fceb0444c09b69bbbd08d63f21a9f58d8705e617301b0a431da593e2",
+      "bytes": 68992,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00287_VRCamera.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VRCamera",
+      "class_name": "ModuleScript",
+      "sha256": "4d54f2692e3b7784a4f879eb8ccc52dc63c017916d33e7cf669889c7e64a7924",
+      "bytes": 85045,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00288_VRCameraTeleportDetector.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VRCameraTeleportDetector",
+      "class_name": "ModuleScript",
+      "sha256": "17b2385051890e4bf2f02248cc63fc04961ee00d63ef4fea27b00b396f32c9fb",
+      "bytes": 1567,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00289_VRVehicleCamera.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VRVehicleCamera",
+      "class_name": "ModuleScript",
+      "sha256": "9499020793913be398d2fc7d302c12e7bbf585d3d20ceb51ac0502a713d9e9d1",
+      "bytes": 68417,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00290_VehicleCamera.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VehicleCamera",
+      "class_name": "ModuleScript",
+      "sha256": "1068676ce6d9a042a78f7828594eb82bedd81a68cbad1507c3cbbce608ca16c7",
+      "bytes": 38998,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00291_VehicleCameraConfig.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VehicleCamera.VehicleCameraConfig",
+      "class_name": "ModuleScript",
+      "sha256": "9efab57e18c8502c933a030daeb13267e36940d3689abd44e7b7e476da193f27",
+      "bytes": 741,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00292_VehicleCameraCore.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.VehicleCamera.VehicleCameraCore",
+      "class_name": "ModuleScript",
+      "sha256": "4e03c3b23987c30e030ff1eb688add88e39e541641dc446aad6866a22ae91c1a",
+      "bytes": 41509,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00293_ZoomController.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.ZoomController",
+      "class_name": "ModuleScript",
+      "sha256": "8b1117f490bb0d9d02a35ca23801bf811c781051dd2e9156062cd674315b3b7a",
+      "bytes": 20639,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00294_Popper.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.ZoomController.Popper",
+      "class_name": "ModuleScript",
+      "sha256": "6bc572bcc1a64a31e87362da64f775d0580e18456d539c442318ed85b3c10442",
+      "bytes": 107051,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00295_CameraWrapper.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CommonUtils.CameraWrapper",
+      "class_name": "ModuleScript",
+      "sha256": "12b75c80da044f2a7f2b63e1d6858177442efcc124ba391e8794119577b6ab99",
+      "bytes": 14645,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00296_CharacterUtil.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CommonUtils.CharacterUtil",
+      "class_name": "ModuleScript",
+      "sha256": "0f13ec60431ead5f053a88b5cff88ee5266cb072cc3055e603839a1a87e1817e",
+      "bytes": 26379,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00297_ConnectionUtil.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CommonUtils.ConnectionUtil",
+      "class_name": "ModuleScript",
+      "sha256": "df51085cfaf4f1f74448d279f64c5e50e7208c246bcdcc66d885d75893c88dac",
+      "bytes": 3387,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00298_FlagUtil.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.CommonUtils.FlagUtil",
+      "class_name": "ModuleScript",
+      "sha256": "fe1ead445fb6052cb4777fccd1dcd8542a69503fc0b581845a81f5e77c1f2bdc",
+      "bytes": 909,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00299_ControlModule.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule",
+      "class_name": "ModuleScript",
+      "sha256": "c75c908dd9caffd02c174dc739fc36df0ae9bf1f1752855970314c8a604415ca",
+      "bytes": 135239,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-003/00300_AvatarAbilitiesInterface.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.AvatarAbilitiesInterface",
+      "class_name": "ModuleScript",
+      "sha256": "f9f724b96e034eaa7fd2772daf4099be42533ca8b975b2b5f77dfd22866b3f16",
+      "bytes": 16991,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00301_BaseCharacterController.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.BaseCharacterController",
+      "class_name": "ModuleScript",
+      "sha256": "5c1d50be6c131affa39a68ec6428d36779308d17b99c3499bd8f8daaa8dc0119",
+      "bytes": 2668,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00302_ClickToMoveController.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.ClickToMoveController",
+      "class_name": "ModuleScript",
+      "sha256": "ef3f1ecec7f20b5cd74365d052f66422603bee284f1cde2838a8951d2b2401b7",
+      "bytes": 162984,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00303_ClickToMoveDisplay.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.ClickToMoveDisplay",
+      "class_name": "ModuleScript",
+      "sha256": "cf7e1bc7d734a1085f09d8b34c953869d0dfd77e680e4e1da9d4280bba993a1d",
+      "bytes": 99484,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00304_DynamicThumbstick.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.DynamicThumbstick",
+      "class_name": "ModuleScript",
+      "sha256": "f005c1734aae826640ab721b020190b4918825c4b0d4401e942af725979da41a",
+      "bytes": 164575,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00305_Gamepad.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.Gamepad",
+      "class_name": "ModuleScript",
+      "sha256": "4e219162b44e8ae9d5e61a02be978450447f9e6295d0e6c0dd7b802e406caa0a",
+      "bytes": 46851,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00306_Keyboard.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.Keyboard",
+      "class_name": "ModuleScript",
+      "sha256": "68b05387923b102014eaea8a394d5c1919ad88f837b15883e8353f3ae7bdb9ed",
+      "bytes": 35119,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00307_PathDisplay.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.PathDisplay",
+      "class_name": "ModuleScript",
+      "sha256": "be60dd34ea73619fe9477f646634d30f4c9e44c246091acc394244e002001422",
+      "bytes": 30007,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00308_TouchJump.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.TouchJump",
+      "class_name": "ModuleScript",
+      "sha256": "55195f060fe6dc9c597b08052d283eee02e792dfe353939148ac0c3a5fc5fb65",
+      "bytes": 58564,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00309_TouchThumbstick.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.TouchThumbstick",
+      "class_name": "ModuleScript",
+      "sha256": "f6f31f150ced5d09aa0f3d2b96ce86599d630937afb198bda23e112616bbd4f8",
+      "bytes": 72807,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00310_VRNavigation.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.VRNavigation",
+      "class_name": "ModuleScript",
+      "sha256": "68dfa13104d05b5fe0cb2681aa1e9dc3c7391f3f4ea283c01ae7ac810c066aac",
+      "bytes": 92407,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00311_VehicleController.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.VehicleController",
+      "class_name": "ModuleScript",
+      "sha256": "7edf84e088614d6ab6cfd2cd9edb019defc1f32f59b5fe5ad3bbb940951fcf4e",
+      "bytes": 31838,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00312_PlayerScriptsLoader.client.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.PlayerScriptsLoader",
+      "class_name": "LocalScript",
+      "sha256": "303c4a8f8f4681885a8f068124ca8300193d447994c4ce6667e84baf8336d613",
+      "bytes": 356,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00313_RbxCharacterSounds.client.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.RbxCharacterSounds",
+      "class_name": "LocalScript",
+      "sha256": "2551ec4b5af0aa7b6e3dc8c61cb67ff2eb93a281e10592f52f04510db0c28c86",
+      "bytes": 118889,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00314_AtomicBinding.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.RbxCharacterSounds.AtomicBinding",
+      "class_name": "ModuleScript",
+      "sha256": "87f9832f9929c83e8870350f9cf3f338b634cbb6f16a5e66cd570dee7bfe7cea",
+      "bytes": 52165,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00315_ResetCharacterOff.client.luau",
+      "path": "Mapa-1.StarterPlayer.StarterPlayerScripts.ResetCharacterOff",
+      "class_name": "LocalScript",
+      "sha256": "bd8a10cefa444dc517239a56adec31eea2b10470bc973945cb827d5dbc362433",
+      "bytes": 866,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00316_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Arrow205.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00317_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Barb35.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00318_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Barb36.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00319_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Barb37.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00320_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Barb38.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00321_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Barb39.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00322_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Barb40.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00323_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Barb41.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00324_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Barb411.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00325_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Barb413.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00326_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Barb414.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00327_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Barb42.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00328_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Barb43.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00329_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Barb44.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00330_Animate.client.luau",
+      "path": "Mapa-1.Workspace.Units.Barb45.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-004/00331_Animate.client.luau",
+      "path": "Mapa-1.Workspace.WeeSim.Animate",
+      "class_name": "LocalScript",
+      "sha256": "c54c602da5479270565a86e075894318d9cceeaf01ee73672e9540bde3e03e96",
+      "bytes": 113738,
+      "source": "captured-or-reconstructed-client-source"
+    }
+  ]
+}

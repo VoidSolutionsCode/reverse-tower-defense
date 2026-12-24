@@ -1,0 +1,22 @@
+[
+  {
+    "path": "Mapa-3.Workspace.WeeSim.Health",
+    "class_name": "Script",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Mapa-3.ReplicatedStorage.Modules.Icon",
+    "class_name": "ModuleScript",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Mapa-3.ReplicatedStorage.Modules.Icon.Elements.Menu",
+    "class_name": "ModuleScript",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Mapa-3.ReplicatedStorage.Modules.Icon.Elements.Dropdown",
+    "class_name": "ModuleScript",
+    "reason": "source-not-present-in-export"
+  }
+]

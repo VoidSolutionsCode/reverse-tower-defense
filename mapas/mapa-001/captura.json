@@ -1,0 +1,22 @@
+{
+  "map": 1,
+  "observed_objects": 34266,
+  "isolated_map_objects": 487,
+  "isolated_hierarchy_complete": true,
+  "capture_complete": false,
+  "dedicated_script_instances": 324,
+  "dedicated_sources": 320,
+  "dedicated_unavailable": 4,
+  "script_files": 331,
+  "missing_source_paths": 5,
+  "hashes_verified": true,
+  "scripts_executed": false,
+  "map_name": "Grassland",
+  "color": "verde",
+  "script_folders": {
+    "lote-001": 100,
+    "lote-002": 100,
+    "lote-003": 100,
+    "lote-004": 31
+  }
+}

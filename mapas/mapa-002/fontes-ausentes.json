@@ -1,22 +1,42 @@
 [
   {
-    "path": "Ugc.Workspace.WeeSim.Health",
+    "path": "Mapa-2.Workspace.WeeSim.Health",
     "class_name": "Script",
     "reason": "source-not-present-in-export"
   },
   {
-    "path": "Ugc.ReplicatedStorage.Modules.Icon",
+    "path": "Mapa-2.ReplicatedStorage.Modules.Icon",
     "class_name": "ModuleScript",
     "reason": "source-not-present-in-export"
   },
   {
-    "path": "Ugc.ReplicatedStorage.Modules.Icon.Elements.Menu",
+    "path": "Mapa-2.ReplicatedStorage.Modules.Icon.Elements.Menu",
     "class_name": "ModuleScript",
     "reason": "source-not-present-in-export"
   },
   {
-    "path": "Ugc.ReplicatedStorage.Modules.Icon.Elements.Dropdown",
+    "path": "Mapa-2.ReplicatedStorage.Modules.Icon.Elements.Dropdown",
     "class_name": "ModuleScript",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Mapa-2.Workspace.Units.Mummy206.Animate",
+    "class_name": "LocalScript",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Mapa-2.Workspace.Units.Mummy202.Animate",
+    "class_name": "LocalScript",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Mapa-2.Workspace.Units.Sun Priest201.Animate",
+    "class_name": "LocalScript",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Mapa-2.Workspace.Units.Sun Priest205.Animate",
+    "class_name": "LocalScript",
     "reason": "source-not-present-in-export"
   }
 ]

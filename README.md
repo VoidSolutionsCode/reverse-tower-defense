@@ -1,13 +1,13 @@
-# Scripts capturados pelo VACExporter
+# Lobby e mapas capturados pelo VACExporter
 
-Os arquivos estão em `scripts/lote-001`, `scripts/lote-002`, etc., com no máximo 100 scripts por pasta.
+Cada mapa está identificado e separado em sua própria pasta. Os scripts têm lotes de até 100 arquivos.
 
-`manifest.json` relaciona cada arquivo à sua localização na captura e registra seu SHA-256. O texto foi copiado sem modificar as fontes exportadas; fontes reconstruídas não restauram nomes ou comentários originais. Scripts não foram executados nem tiveram equivalência de comportamento confirmada.
+| Mapa | Identificação | Fontes/versões | Pasta |
+| --- | --- | ---: | --- |
+| 1 — Grassland | verde | 331 | [mapas/mapa-001](mapas/mapa-001) |
+| 2 — Sands Of Eternity | areia | 426 | [mapas/mapa-002](mapas/mapa-002) |
+| 3 — Shiverpeak | neve | 400 | [mapas/mapa-003](mapas/mapa-003) |
 
-`fontes-ausentes.json` lista instâncias cuja fonte não estava presente. Conteúdo exclusivo do servidor ou não carregado no cliente pode permanecer ausente. Este pacote não é um backup completo de um jogo funcional.
+Cada pasta inclui o modelo isolado, o ZIP da cena, os scripts e os relatórios de recuperação. Há conteúdo indisponível no cliente e propriedades não recuperadas; os relatórios registram essas lacunas. Scripts reconstruídos não preservam necessariamente nomes ou comentários originais e não tiveram equivalência de comportamento verificada.
 
-## Capturas
-
-Lobby: 299 fontes recuperadas. Invasion: 320 fontes recuperadas. A união preserva 418 fontes distintas por caminho, classe e conteúdo, distribuídas em cinco lotes (100/100/100/100/18). Versões diferentes do mesmo script são preservadas.
-
-Há 22 caminhos sem fonte recuperada na união. Os dados e motivos de cada captura constam em `relatorio-capturas.json`. As cenas e modelos permanecem no arquivo local da captura; este repositório contém os scripts e relatórios.
+A pasta histórica [scripts/](scripts/) preserva a coleta inicial conjunta do lobby e do mapa verde. Para o mapa verde separado, use [mapas/mapa-001/](mapas/mapa-001/).

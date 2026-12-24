@@ -1,0 +1,7 @@
+
+# Preserve captured source bytes
+*.luau -text
+*.json -text
+*.md -text
+*.rbxmx -text
+*.zip binary

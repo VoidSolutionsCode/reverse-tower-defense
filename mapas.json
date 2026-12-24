@@ -1,0 +1,39 @@
+[
+  {
+    "map": 1,
+    "name": "Grassland",
+    "color": "verde",
+    "scripts": 331,
+    "folders": {
+      "lote-001": 100,
+      "lote-002": 100,
+      "lote-003": 100,
+      "lote-004": 31
+    }
+  },
+  {
+    "map": 2,
+    "name": "Sands Of Eternity",
+    "color": "areia",
+    "scripts": 426,
+    "folders": {
+      "lote-001": 100,
+      "lote-002": 100,
+      "lote-003": 100,
+      "lote-004": 100,
+      "lote-005": 26
+    }
+  },
+  {
+    "map": 3,
+    "name": "Shiverpeak",
+    "color": "neve",
+    "scripts": 400,
+    "folders": {
+      "lote-001": 100,
+      "lote-002": 100,
+      "lote-003": 100,
+      "lote-004": 100
+    }
+  }
+]
