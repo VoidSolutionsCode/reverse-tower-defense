@@ -1,0 +1,5 @@
+*.dpapi
+*.sqlite3
+*.exe
+.env
+.env.*
