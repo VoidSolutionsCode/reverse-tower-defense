@@ -1,0 +1,785 @@
+{
+  "schema": "vac.github-scripts.v1",
+  "scripts": 96,
+  "folders": {
+    "lote-001": 96
+  },
+  "max_scripts_per_folder": 100,
+  "bytes": 10879645,
+  "missing_sources": 0,
+  "possible_secret_files": [],
+  "scripts_executed": false,
+  "source_text_preserved": true,
+  "original_comments_names_guaranteed": false,
+  "gameplay_equivalence_verified": false,
+  "files": [
+    {
+      "file": "scripts/lote-001/00001_LoadingScript.client.luau",
+      "path": "VAC Session Archive.StarterGui.LoadingGui.MainFrame.LoadingScript",
+      "class_name": "LocalScript",
+      "sha256": "099b93fb99732446d04d918a7a526ef42371eec2a2f59ef63684558586dbace8",
+      "bytes": 114720,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00002_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Projectiles.Drop.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00003_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Boulder185.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00004_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Boulder248.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00005_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy102.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00006_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy107.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00007_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy112.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00008_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy116.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00009_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy121.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00010_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy125.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00011_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy130.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00012_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy138.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00013_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy142.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00014_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy148.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00015_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy156.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00016_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy161.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00017_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy166.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00018_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy170.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00019_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy175.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00020_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy179.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00021_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy184.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00022_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy189.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00023_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy192.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00024_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy196.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00025_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy215.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00026_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy220.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00027_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy224.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00028_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy229.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00029_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy234.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00030_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy238.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00031_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy243.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00032_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy246.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00033_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy250.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00034_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy256.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00035_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy260.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00036_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy264.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00037_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy34.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00038_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy38.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00039_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy53.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00040_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy58.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00041_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy62.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00042_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy67.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00043_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy71.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00044_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy76.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00045_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy81.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00046_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy84.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00047_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy88.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00048_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy94.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00049_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Mummy98.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00050_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest101.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00051_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest106.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00052_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest111.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00053_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest115.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00054_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest120.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00055_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest124.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00056_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest129.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00057_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest134.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00058_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest137.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00059_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest141.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00060_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest147.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00061_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest151.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00062_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest155.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00063_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest160.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00064_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest165.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00065_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest169.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00066_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest174.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00067_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest178.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00068_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest183.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00069_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest188.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00070_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest191.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00071_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest195.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00072_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest214.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00073_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest219.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00074_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest223.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00075_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest228.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00076_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest232.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00077_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest237.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00078_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest242.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00079_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest245.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00080_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest249.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00081_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest255.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00082_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest259.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00083_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest263.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00084_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest33.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00085_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest37.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00086_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest52.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00087_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest57.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00088_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest61.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00089_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest66.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00090_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest70.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00091_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest75.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00092_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest80.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00093_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest83.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00094_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest87.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00095_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest93.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    },
+    {
+      "file": "scripts/lote-001/00096_Animate.client.luau",
+      "path": "VAC Session Archive.Workspace.Units.Sun Priest97.Animate",
+      "class_name": "LocalScript",
+      "sha256": "79fb8bf764240bc7bdf62acfb4de398603ef435919de168a336d54abe6988bf5",
+      "bytes": 113315,
+      "source": "captured-or-reconstructed-client-source"
+    }
+  ]
+}
