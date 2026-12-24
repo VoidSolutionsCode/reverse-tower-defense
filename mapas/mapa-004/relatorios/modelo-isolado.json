@@ -1,0 +1,5707 @@
+{
+  "schema": "roblox-exporter.save.v1",
+  "source": "external-client",
+  "pid": 2632,
+  "model_file": "C:\\Users\\Carlos\\Desktop\\Captura-Lobby-Mapa-20261223\\mapa-004-isolado\\VAC-Export-2fb15eac-bd66-412c-86ac-0983e5b7919e\\Map-20261224-120710-4f4d4e59.rbxmx",
+  "nodes": 1740,
+  "capture_complete": true,
+  "gui_container_export": false,
+  "runtime_gui": {
+    "status": "not-requested",
+    "captured_roots": 0,
+    "templates_archived": 0
+  },
+  "editable_images": {
+    "references": 0,
+    "unique_images": 0,
+    "raw_pixel_bytes": 0,
+    "static_observed_frames": true,
+    "animation_reconstructed": false,
+    "game_logic_reconstructed": false,
+    "generated_client_script": false,
+    "requires_play_mode": false,
+    "runtime_memory_budget_required": false
+  },
+  "selection_source_class": "Folder",
+  "hierarchy_complete": true,
+  "coverage": {
+    "hierarchy_complete": true,
+    "all_properties_captured": false,
+    "world_complete": false,
+    "visibility": "client-loaded-instances",
+    "batch_size": 50,
+    "global_timeout_seconds": null,
+    "property_retry": {
+      "objects_attempted": 0,
+      "objects_updated": 0,
+      "issues_resolved": 0,
+      "budget_exhausted": false
+    },
+    "visual_properties_captured": true,
+    "attributes_captured": true,
+    "script_source_captured": true,
+    "terrain_voxels_captured": false,
+    "terrain": {
+      "status": "not-present",
+      "instances": [],
+      "captured_instances": [],
+      "missing_instances": [],
+      "voxels_captured": false,
+      "reason": null,
+      "scope": "Captured client-loaded voxel volume. Appearance and unloaded regions require separate checks."
+    },
+    "scope": "selected instance",
+    "selection_root": "a000002b4bf4ec5f0",
+    "include_descendants": true,
+    "include_scripts": true,
+    "services": [
+      "Lighting",
+      "MaterialService",
+      "ReplicatedFirst",
+      "ReplicatedStorage",
+      "ServerScriptService",
+      "ServerStorage",
+      "SoundService",
+      "StarterGui",
+      "StarterPack",
+      "StarterPlayer",
+      "Teams",
+      "TextChatService",
+      "Workspace"
+    ],
+    "excluded_services": []
+  },
+  "fidelity": {
+    "property_gaps": [
+      {
+        "class_name": "Part",
+        "property": "CustomPhysicalProperties",
+        "count": 559,
+        "examples": [
+          "a000002c84a13ee00",
+          "a000002c81c1dd400",
+          "a000002c81c1d9000",
+          "a000002c81c1d9600",
+          "a000002c84b1aec00",
+          "a000002c84b1a4000",
+          "a000002b498edf800",
+          "a000002c84a13b000"
+        ]
+      },
+      {
+        "class_name": "Part",
+        "property": "MaterialVariant",
+        "count": 559,
+        "examples": [
+          "a000002c84a13ee00",
+          "a000002c81c1dd400",
+          "a000002c81c1d9000",
+          "a000002c81c1d9600",
+          "a000002c84b1aec00",
+          "a000002c84b1a4000",
+          "a000002b498edf800",
+          "a000002c84a13b000"
+        ]
+      },
+      {
+        "class_name": "MeshPart",
+        "property": "CustomPhysicalProperties",
+        "count": 912,
+        "examples": [
+          "a000002c84b6de800",
+          "a000002c84b6dc400",
+          "a000002c84e0ba800",
+          "a000002c84e0b9c00",
+          "a000002c81cacf000",
+          "a000002c834fc8400",
+          "a000002c834fc7400",
+          "a000002c835118000"
+        ]
+      },
+      {
+        "class_name": "MeshPart",
+        "property": "Massless",
+        "count": 912,
+        "examples": [
+          "a000002c84b6de800",
+          "a000002c84b6dc400",
+          "a000002c84e0ba800",
+          "a000002c84e0b9c00",
+          "a000002c81cacf000",
+          "a000002c834fc8400",
+          "a000002c834fc7400",
+          "a000002c835118000"
+        ]
+      },
+      {
+        "class_name": "MeshPart",
+        "property": "MaterialVariant",
+        "count": 912,
+        "examples": [
+          "a000002c84b6de800",
+          "a000002c84b6dc400",
+          "a000002c84e0ba800",
+          "a000002c84e0b9c00",
+          "a000002c81cacf000",
+          "a000002c834fc8400",
+          "a000002c834fc7400",
+          "a000002c835118000"
+        ]
+      },
+      {
+        "class_name": "WedgePart",
+        "property": "CustomPhysicalProperties",
+        "count": 4,
+        "examples": [
+          "a000002c84a4f4600",
+          "a000002c84b1a3e00",
+          "a000002c84b1a0800",
+          "a000002c84b1a8000"
+        ]
+      },
+      {
+        "class_name": "WedgePart",
+        "property": "Massless",
+        "count": 4,
+        "examples": [
+          "a000002c84a4f4600",
+          "a000002c84b1a3e00",
+          "a000002c84b1a0800",
+          "a000002c84b1a8000"
+        ]
+      },
+      {
+        "class_name": "WedgePart",
+        "property": "MaterialVariant",
+        "count": 4,
+        "examples": [
+          "a000002c84a4f4600",
+          "a000002c84b1a3e00",
+          "a000002c84b1a0800",
+          "a000002c84b1a8000"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "reference": "https://assetdelivery.roblox.com/v1/asset/?id=10695030316",
+        "asset_id": "10695030316",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:10695030316",
+        "references": [
+          "https://assetdelivery.roblox.com/v1/asset/?id=10695030316"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c84b6de800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0ba800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b9c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cacf000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc7400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835118000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835118400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352f7c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711a800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710f000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710d000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837450800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c17000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1d800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c17400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c12000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388cd000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c5c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c9400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c1800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851906800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14119279955",
+        "asset_id": "14119279955",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14119279955",
+        "references": [
+          "rbxassetid://14119279955"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c84b6dc400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc8400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835115800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c15000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c4400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4f800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14123185897",
+        "asset_id": "14123185897",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14123185897",
+        "references": [
+          "rbxassetid://14123185897"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c84b6d9400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac8400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710fc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388ca800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975dc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839754000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://94690582516830",
+        "asset_id": "94690582516830",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:94690582516830",
+        "references": [
+          "rbxassetid://94690582516830"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c84b6d6400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bd800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c13000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9bc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://7481951153",
+        "asset_id": "7481951153",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:7481951153",
+        "references": [
+          "rbxassetid://7481951153"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c823862ae0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c8238672e0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c823868ae0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c82386e4e0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c824c742e0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c824c7aee0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c824c74ee0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c824c7b4e0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://80208833689382",
+        "asset_id": "80208833689382",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:80208833689382",
+        "references": [
+          "rbxassetid://80208833689382"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c84a132c00",
+            "class_name": "Sound",
+            "property": "SoundId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://107251295851688",
+        "asset_id": "107251295851688",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:107251295851688",
+        "references": [
+          "rbxassetid://107251295851688"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c824c70ce0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://7216851225",
+        "asset_id": "7216851225",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:7216851225",
+        "references": [
+          "rbxassetid://7216851225"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c824c7f0e0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c8250b66e0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://6905003203",
+        "asset_id": "6905003203",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:6905003203",
+        "references": [
+          "rbxassetid://6905003203"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c81c69e1f0",
+            "class_name": "Texture",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002b48167ccf0",
+            "class_name": "Texture",
+            "property": "Texture"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://102422946692153",
+        "asset_id": "102422946692153",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:102422946692153",
+        "references": [
+          "rbxassetid://102422946692153"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c834024000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834021800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837116c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a98400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a97c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a93000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a98800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc9000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f46800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851907400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839753400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851906c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://108278957115422",
+        "asset_id": "108278957115422",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:108278957115422",
+        "references": [
+          "rbxassetid://108278957115422"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c834023400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cacb000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837113000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a9a000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a91000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a9f800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a92000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcd800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f41000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190ac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839755c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851902000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://110521551837265",
+        "asset_id": "110521551837265",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:110521551837265",
+        "references": [
+          "rbxassetid://110521551837265"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c834024400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83402d400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837115800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a9d800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a90800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839c1f800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a9a800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcb400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851905800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190f400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839754800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851907800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://105376134005550",
+        "asset_id": "105376134005550",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:105376134005550",
+        "references": [
+          "rbxassetid://105376134005550"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c834fc2000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a9b800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839751000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://75396531034649",
+        "asset_id": "75396531034649",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:75396531034649",
+        "references": [
+          "rbxassetid://75396531034649"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c834fcbc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a9a400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839751800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14154188621",
+        "asset_id": "14154188621",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14154188621",
+        "references": [
+          "rbxassetid://14154188621"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c837c1ac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c5800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837395800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837457000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d6800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511b000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837390800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c94000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9d400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bd000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcf400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c96c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d2000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bfc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711e000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cacec00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710c000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac6400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837105000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388cc400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c99c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c13800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1c000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c7c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511bc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d2800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837393800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837396000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c0800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835114800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710e000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac5800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975e400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c6800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac1c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c17800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c16000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837397000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bcc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388cd400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc7800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837105c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352f3800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b9800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975bc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835117000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c95800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c10800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f45800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352f8000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711c800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f41400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f48000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835113000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190c800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c97c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851908c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14154188227",
+        "asset_id": "14154188227",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14154188227",
+        "references": [
+          "rbxassetid://14154188227"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c837c1f400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c6400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837101800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837398800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d5400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511c800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837113400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c7800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c11000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6da400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835110800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839757c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac7400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cacdc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711f000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6dac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739b400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b1c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837114400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c5400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975f000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837393c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710e400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c9800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511c400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac4c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837102800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837393400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1e400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc3000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837117800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d8400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c99400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388cb000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0ba000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975e000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837454400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837107400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cacd000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c5000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352f1000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837396800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835117400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bf400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c95400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835112000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c93000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839753800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4b000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835116400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711e800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f41c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4a000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711a400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851903c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9b400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851908800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14154188003",
+        "asset_id": "14154188003",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14154188003",
+        "references": [
+          "rbxassetid://14154188003"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c837c1b400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c91c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837392c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c13400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b8c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511cc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837107000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c11800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c97800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac0400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc4000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839756c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cacc800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bc400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739dc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b2400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739ec00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6dd800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710b400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1cc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975f400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837118000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837104400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c1000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc9400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b8800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837102c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837399800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c92400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc7c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837457c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b3000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c15800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839758400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d6000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c93400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837395c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837457800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b0400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c98800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f92000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837393000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcc000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac3000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c3c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f99000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c98400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839750800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4d400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc8000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835119400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f40800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f42c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511e800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190e000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c13c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851904800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14154188801",
+        "asset_id": "14154188801",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14154188801",
+        "references": [
+          "rbxassetid://14154188801"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c837c94c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c90800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739c800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837101400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac1000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511f800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739bc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c12c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388ccc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0be400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fce800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388cc800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d5000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac2400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837114c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac5400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837109000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d3c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837115000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c96400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1b800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711ec00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710f400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9d000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcf800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bb800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710ec00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739a800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388cb400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc8c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837118c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6ddc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388cfc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839755800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b8000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c6c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837106000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711bc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac4400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1e000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352f8800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710c800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352fec00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0be000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388cd800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835111c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975d800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c7000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f47000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511d000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710c400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851904000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851905c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837111000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190f000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1d000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190c000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14154187469",
+        "asset_id": "14154187469",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14154187469",
+        "references": [
+          "rbxassetid://14154187469"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c837c9cc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388ca000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837106400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83745b400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d7000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f99c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739d000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839757000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c8c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6dd000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc4800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c16400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4b28a4000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b9000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837392000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac5c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837101000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b1000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c16c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c3800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c17c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837455400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711f800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975cc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fca400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b1400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837394c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837108c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c96800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f95000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837397c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6de400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c2c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c91800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6dbc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c9000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837397800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83745c400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bb400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c8400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835115400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837114000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcb000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bdc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c0c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f9a000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c12400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839750400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f47400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835118800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711a000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f45000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190bc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837117000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190a800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c97400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851901000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14154189005",
+        "asset_id": "14154189005",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14154189005",
+        "references": [
+          "rbxassetid://14154189005"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c837c9e000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388ca400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837390400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837398000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b6800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835111400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83745b000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c0400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c95c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cacd400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352f7000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c16800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d5c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b2000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837107c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0be800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837105800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b4c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837111800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388cb800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975d000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837399400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710d400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388ce000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352f4400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac2800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837119c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739d800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9e400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352f4800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837103000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6dcc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9f000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975ac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6da800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839753000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837391800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83745cc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac9400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1b000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352f2400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1f000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835115000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b4800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9f400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835116000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c8000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839752c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f42000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f9d000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837111400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f46400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4bc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837112800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851909000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c15400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190c400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14154186996",
+        "asset_id": "14154186996",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14154186996",
+        "references": [
+          "rbxassetid://14154186996"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c837c94800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c2800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837119000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710dc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cace000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352f1c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710e800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9b800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975e800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bec00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352fd400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c18000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b4000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d7800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837110800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b3800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837456800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bc000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837390c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c3000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c90400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c18400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837395000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388ce800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511f400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6dc800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837399000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837117400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839757800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511a000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739b800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0ba400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c3400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975a800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b5400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839752000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83745fc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837100400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d9c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c98c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835111800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83745bc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511dc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cacd800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1c400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f98400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975b000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c95000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f43800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511e000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837111c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f44c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190d000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711b400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851903400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1a400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190b000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14154187846",
+        "asset_id": "14154187846",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14154187846",
+        "references": [
+          "rbxassetid://14154187846"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c8388c4000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975b800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837392400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837396c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bbc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835119c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739f800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9b000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9ac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d5800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511f000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9e800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d3800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d9800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837392800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac9800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739b000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b6c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711d800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975a400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c4800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739a400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c14800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388cf000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc6400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bc800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837102000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739c400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c14c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc1400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739fc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b0800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c12800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839754c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac3400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c15c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739e000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c19c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d6c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9a800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835113400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c18800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc0400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81caccc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c2000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511d800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975f800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c1400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4c800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f92800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837117c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190e800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851900c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511a800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851903000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c11400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851905000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14154188472",
+        "asset_id": "14154188472",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14154188472",
+        "references": [
+          "rbxassetid://14154188472"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c8388cac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1f800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837453800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837109800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d9000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511b800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837103400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388cf400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c92000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d1800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f96c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1e800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b3c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d8800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739f000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cacfc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1a000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cacc400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c18c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c96000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839758000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837108400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837101c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975c400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352f0400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6db000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837391000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837395400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839759800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835113c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710b000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac0800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839759c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9dc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b2c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9c800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739ac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83745e000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d4000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c99800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352fd000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837399c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352ff000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6df800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c97000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511fc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839750c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9ec00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4f400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc5400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837109c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4b800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4c400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835112c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190ec00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1dc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190f800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14154187236",
+        "asset_id": "14154187236",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14154187236",
+        "references": [
+          "rbxassetid://14154187236"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c839755400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1fc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837104800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837458400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac6000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcd000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83745c800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c93c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975fc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6df400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352fc400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388cbc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b9400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6da000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837458000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b5000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739a000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bf800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83745c000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c19800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c91000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837100c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837100800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9c000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835117c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac4000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837108000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837459c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c9c400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835113800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710ac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b4400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975c000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975a000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e5e3c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839757400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710cc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1ec00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6df000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c11c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f93400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739f400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835119000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6dc000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839758800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352ff800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c98000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c93800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4d000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352f6000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837103800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4e800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190fc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837115c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851904400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c92c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851902c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14154187674",
+        "asset_id": "14154187674",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14154187674",
+        "references": [
+          "rbxassetid://14154187674"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c839756400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c19400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711b000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739c000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6dd400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f94c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837394800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c92800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c4c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6dfc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352f4000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388cf800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d0c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0b0c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739cc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4aabbfc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837459000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6db800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837391400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c14000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1c800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837456400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c10400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c91400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835110c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bf000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739d400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83745f800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1a800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835117800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837116000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d8c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c94400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c10c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac9c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c99000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837112400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837397400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6de000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1d400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352ff400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837109400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511e400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cacf800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388cc000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835112800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839752400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388ce400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f44000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835116c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837102400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f47c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4dc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837112c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851900400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c9c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851908000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://111388813181726",
+        "asset_id": "111388813181726",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:111388813181726",
+        "references": [
+          "rbxassetid://111388813181726"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c833f94400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c1bc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6dec00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837108800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83739e400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837398400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837106c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837107800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710a400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://78823254071179",
+        "asset_id": "78823254071179",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:78823254071179",
+        "references": [
+          "rbxassetid://78823254071179"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c837119400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a95000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83402c800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a91400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a92400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a97000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a9cc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a95400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a99000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14143071706",
+        "asset_id": "14143071706",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14143071706",
+        "references": [
+          "rbxassetid://14143071706"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c834fc6c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834022000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834025800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a93c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc6000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a93800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a9f400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a9e400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83402d800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839c1b000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837110400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a96800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcfc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f9d800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4ec00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711dc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac2c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc3400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc2800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851908400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975ec00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc5000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc4400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cacac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fca800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fce400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f96800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851903800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839751400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839756000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc6800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b38ac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851906400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f90400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a9b000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851901800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190dc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc1000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839758c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851904c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851909400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f98800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fce000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711f400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851906000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851907000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190d800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839753c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a9e800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a90c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839751c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f48c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc0800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc4c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f91400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4a400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81caca000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a98c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851902800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a96400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcf000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a93400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837104c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a94000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839c14c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14143073491",
+        "asset_id": "14143073491",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14143073491",
+        "references": [
+          "rbxassetid://14143073491"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c834fc2c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac8000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bd400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839754400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcdc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837c19000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710a800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837391c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d2400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c8800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352f2000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837398c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc9800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f9f800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4e000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837118400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cacb800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc3800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190b400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a99c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc0c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcc800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f99400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fccc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcd400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f9fc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851901400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839759400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975c800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f44400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b38fc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851902400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f9bc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a9e000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190a000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851909800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f49400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975b400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851901c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190d400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f95c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc3c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837118800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851907c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851900800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190b800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839756800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a97400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851909c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a9c000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b387400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc1800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fc1c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190e400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002b4a2f4ac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcb800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a9bc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c85190a400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c851905400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c833f91000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839752800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710a000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83975d400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839a94400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14158529886",
+        "asset_id": "14158529886",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14158529886",
+        "references": [
+          "rbxassetid://14158529886"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c8352f3400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511d400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834fcc400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6db400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac3800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac7800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d8000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac5000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8388c7400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839759000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14158530057",
+        "asset_id": "14158530057",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14158530057",
+        "references": [
+          "rbxassetid://14158530057"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c835112400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83710f800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837113800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834024800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac2000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834020c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834027000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834022c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839c1ac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839c17000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14158530208",
+        "asset_id": "14158530208",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14158530208",
+        "references": [
+          "rbxassetid://14158530208"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c837113c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711b800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83711d400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83402dc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac7000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83402cc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834024c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83402f400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839c13c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c839c11000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://71682402226034",
+        "asset_id": "71682402226034",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:71682402226034",
+        "references": [
+          "rbxassetid://71682402226034"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c84b6d4800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d4c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837110c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://106677164581096",
+        "asset_id": "106677164581096",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:106677164581096",
+        "references": [
+          "rbxassetid://106677164581096"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c83402bc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c834026400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837116400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://133716914897990",
+        "asset_id": "133716914897990",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:133716914897990",
+        "references": [
+          "rbxassetid://133716914897990"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c81caca400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c81cac1800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837115400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511c000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://106378256227731",
+        "asset_id": "106378256227731",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:106378256227731",
+        "references": [
+          "rbxassetid://106378256227731"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c834021c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83402a000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511ec00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c837119800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://73040897800059",
+        "asset_id": "73040897800059",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:73040897800059",
+        "references": [
+          "rbxassetid://73040897800059"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c81cac8c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84b6d7c00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://113147553524914",
+        "asset_id": "113147553524914",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:113147553524914",
+        "references": [
+          "rbxassetid://113147553524914"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c81cacbc00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c84e0bb000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://108665608491692",
+        "asset_id": "108665608491692",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:108665608491692",
+        "references": [
+          "rbxassetid://108665608491692"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c834021400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83402ec00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://134429925703350",
+        "asset_id": "134429925703350",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:134429925703350",
+        "references": [
+          "rbxassetid://134429925703350"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c8352f7800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c835114000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c8352fac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://129620989322323",
+        "asset_id": "129620989322323",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:129620989322323",
+        "references": [
+          "rbxassetid://129620989322323"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c834fc5800",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511ac00",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://94348572183980",
+        "asset_id": "94348572183980",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:94348572183980",
+        "references": [
+          "rbxassetid://94348572183980"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c835111000",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          },
+          {
+            "node": "a000002c83511a400",
+            "class_name": "MeshPart",
+            "property": "MeshId"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://110466045928079",
+        "asset_id": "110466045928079",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:110466045928079",
+        "references": [
+          "rbxassetid://110466045928079"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c8250b8ae0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c8250be4e0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c8250b12e0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c8250b78e0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c825499ce0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c825493ce0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c8254930e0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          }
+        ]
+      },
+      {
+        "reference": "rbxassetid://14004161351",
+        "asset_id": "14004161351",
+        "version": null,
+        "kind": "remote-asset",
+        "key": "id:14004161351",
+        "references": [
+          "rbxassetid://14004161351"
+        ],
+        "availability": "not-checked",
+        "downloaded": false,
+        "uses": [
+          {
+            "node": "a000002c8250bcce0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c8250bf6e0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c8250bd2e0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c8250b2ae0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c8254978e0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c82549b4e0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          },
+          {
+            "node": "a000002c82549cce0",
+            "class_name": "ParticleEmitter",
+            "property": "Texture"
+          }
+        ]
+      }
+    ],
+    "terrain": {
+      "status": "not-present",
+      "instances": [],
+      "captured_instances": [],
+      "missing_instances": [],
+      "voxels_captured": false,
+      "reason": null,
+      "scope": "Captured client-loaded voxel volume. Appearance and unloaded regions require separate checks."
+    },
+    "modern_avatar_descriptions": [],
+    "visual_property_gaps": [],
+    "visual_properties_complete": true,
+    "script_gaps": [],
+    "dumper_requests": [
+      "BasePart.CustomPhysicalProperties",
+      "BasePart.Massless",
+      "BasePart.MaterialVariant"
+    ],
+    "tracked_properties_complete": false,
+    "tracked_asset_files_complete": false
+  },
+  "dumper_requests": [
+    "BasePart.CustomPhysicalProperties",
+    "BasePart.Massless",
+    "BasePart.MaterialVariant"
+  ],
+  "script_recovery": {
+    "requested": true,
+    "attempted": 0,
+    "unavailable_reasons": {},
+    "container_metadata_complete": true,
+    "scripts_found": 0,
+    "sources_embedded": 0,
+    "sources_unavailable": 0,
+    "complete": true,
+    "recovered_bytes": 0,
+    "results": [],
+    "scope": "partial reconstruction, no original-source guarantee"
+  },
+  "source_formatting": {
+    "remove_comments": false,
+    "sources_changed": 0,
+    "comments_removed": 0,
+    "comment_bytes_removed": 0,
+    "compiler_directives_removed": false,
+    "line_numbers_preserved": true,
+    "changes": []
+  },
+  "pending_scripts": {
+    "schema": "vac.pending-scripts.v1",
+    "state": "not-needed",
+    "requested": true,
+    "attempted": 0,
+    "captures_saved": 0,
+    "captures_staged": 0,
+    "omitted": 0,
+    "payload_bytes": 0,
+    "limits": {
+      "payload_bytes": 268435456,
+      "entries": 8192
+    },
+    "archive_committed": false,
+    "source_recovery_complete": false,
+    "bytecode_executed": false,
+    "errors": []
+  },
+  "visual_reference": {
+    "status": "saved",
+    "schema": "vac.visual-reference.v1",
+    "representation": "rendered-screen-reference",
+    "editable": false,
+    "original_assets_recovered": false,
+    "transparency_preserved": false,
+    "captured_surface": "selected-foreground-client",
+    "width": 1920,
+    "height": 1017,
+    "full_frame_file": "C:\\Users\\Carlos\\Desktop\\Captura-Lobby-Mapa-20261223\\mapa-004-isolado\\VAC-Export-2fb15eac-bd66-412c-86ac-0983e5b7919e\\visual-5c966e43d1a2\\client-reference.png",
+    "sha256": "10fb0fe9ee5139b3bf9a0f9a7adca97468f67e43da67be8d858306f99b84bf76",
+    "items": [],
+    "skipped": [],
+    "scope": "Visible pixels only. No hidden views, original textures, scripts, geometry or behavior are reconstructed.",
+    "manifest_file": "C:\\Users\\Carlos\\Desktop\\Captura-Lobby-Mapa-20261223\\mapa-004-isolado\\VAC-Export-2fb15eac-bd66-412c-86ac-0983e5b7919e\\visual-5c966e43d1a2\\manifest.json"
+  },
+  "visual_object_pack": {
+    "status": "not-supported",
+    "original_assets_recovered": false
+  },
+  "asset_recovery": {
+    "status": "saved",
+    "schema": "vac.asset-recovery-plan.v1",
+    "project_sha256": "621d5ab6a1e7f18432161b0a20901561da84a7019c255b6266a5a67351567aac",
+    "assets_total": 44,
+    "uses_total": 940,
+    "by_property": {
+      "Texture.Texture": 2,
+      "MeshPart.MeshId": 912,
+      "ParticleEmitter.Texture": 25,
+      "Sound.SoundId": 1
+    },
+    "network_requests": false,
+    "permissions_changed": false,
+    "original_assets_recovered": false,
+    "plan_file": "C:\\Users\\Carlos\\Desktop\\Captura-Lobby-Mapa-20261223\\mapa-004-isolado\\VAC-Export-2fb15eac-bd66-412c-86ac-0983e5b7919e\\Map-20261224-120710-4f4d4e59.asset-plan.json",
+    "source_preserved": true
+  },
+  "render_context": {
+    "status": "unavailable",
+    "coordinate_mapping_verified": false,
+    "next_action": "Compare the GUI at the source game viewport and graphics settings.",
+    "reason": "viewport-reader-not-calibrated",
+    "reference_image_size": [
+      1920,
+      1017
+    ]
+  },
+  "issues": [],
+  "timings": {
+    "capture_seconds": 1.52424,
+    "write_seconds": 0.325594,
+    "visual_reference_seconds": 0.371128,
+    "asset_plan_seconds": 0.904997,
+    "pending_scripts_seconds": 0.000358,
+    "total_seconds": 3.153486
+  },
+  "client": {
+    "executable": "RobloxPlayerBeta.exe",
+    "version": null,
+    "fingerprint": "99019f4f9d6062717bf6a647ab2a2742a584026527b7edad8283642852dae458",
+    "pe_timestamp": 1141258681,
+    "image_size": 160911360
+  },
+  "script_bundle": {
+    "directory": "C:\\Users\\Carlos\\Desktop\\Captura-Lobby-Mapa-20261223\\mapa-004-isolado\\VAC-Export-2fb15eac-bd66-412c-86ac-0983e5b7919e\\Map-20261224-120710-4f4d4e59.scripts",
+    "manifest_file": "C:\\Users\\Carlos\\Desktop\\Captura-Lobby-Mapa-20261223\\mapa-004-isolado\\VAC-Export-2fb15eac-bd66-412c-86ac-0983e5b7919e\\Map-20261224-120710-4f4d4e59.scripts\\scripts.json",
+    "schema": "vacd.script-bundle.v1",
+    "scope": "scripts in exported capture",
+    "coverage": {
+      "hierarchy_complete": true,
+      "all_properties_captured": false,
+      "world_complete": false,
+      "visibility": "client-loaded-instances",
+      "batch_size": 50,
+      "global_timeout_seconds": null,
+      "property_retry": {
+        "objects_attempted": 0,
+        "objects_updated": 0,
+        "issues_resolved": 0,
+        "budget_exhausted": false
+      },
+      "visual_properties_captured": true,
+      "attributes_captured": true,
+      "script_source_captured": true,
+      "terrain_voxels_captured": false,
+      "terrain": {
+        "status": "not-present",
+        "instances": [],
+        "captured_instances": [],
+        "missing_instances": [],
+        "voxels_captured": false,
+        "reason": null,
+        "scope": "Captured client-loaded voxel volume. Appearance and unloaded regions require separate checks."
+      },
+      "scope": "selected instance",
+      "selection_root": "a000002b4bf4ec5f0",
+      "include_descendants": true,
+      "include_scripts": true,
+      "services": [
+        "Lighting",
+        "MaterialService",
+        "ReplicatedFirst",
+        "ReplicatedStorage",
+        "ServerScriptService",
+        "ServerStorage",
+        "SoundService",
+        "StarterGui",
+        "StarterPack",
+        "StarterPlayer",
+        "Teams",
+        "TextChatService",
+        "Workspace"
+      ],
+      "excluded_services": []
+    },
+    "hierarchy_complete": true,
+    "state": "finished",
+    "complete": true,
+    "scripts_found": 0,
+    "results": [],
+    "raw_requested": false,
+    "storage": "files",
+    "limits": {
+      "scripts": 0,
+      "scripts_mode": "capture",
+      "bytes": null,
+      "seconds": null,
+      "batch_size": 50
+    },
+    "attempted": 0,
+    "bytes_written": 0,
+    "sources_saved": 0,
+    "bytecodes_saved": 0,
+    "sources_complete": true,
+    "raw_complete": null
+  }
+}

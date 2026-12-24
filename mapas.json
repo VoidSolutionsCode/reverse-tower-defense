@@ -35,5 +35,16 @@
       "lote-003": 100,
       "lote-004": 100
     }
+  },
+  {
+    "map": 4,
+    "name": "Undead Fields",
+    "scripts": 327,
+    "folders": {
+      "lote-001": 100,
+      "lote-002": 100,
+      "lote-003": 100,
+      "lote-004": 27
+    }
   }
 ]

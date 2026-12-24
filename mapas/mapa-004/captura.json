@@ -1,0 +1,21 @@
+{
+  "map": 4,
+  "observed_objects": 38513,
+  "isolated_map_objects": 1740,
+  "isolated_hierarchy_complete": true,
+  "capture_complete": false,
+  "dedicated_script_instances": 321,
+  "dedicated_sources": 317,
+  "dedicated_unavailable": 4,
+  "script_files": 327,
+  "missing_source_paths": 8,
+  "hashes_verified": true,
+  "scripts_executed": false,
+  "map_name": "Undead Fields",
+  "script_folders": {
+    "lote-001": 100,
+    "lote-002": 100,
+    "lote-003": 100,
+    "lote-004": 27
+  }
+}

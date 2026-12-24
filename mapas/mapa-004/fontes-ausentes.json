@@ -1,0 +1,42 @@
+[
+  {
+    "path": "Mapa-4.Workspace.WeeSim.Health",
+    "class_name": "Script",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Mapa-4.ReplicatedStorage.Modules.Icon",
+    "class_name": "ModuleScript",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Mapa-4.ReplicatedStorage.Modules.Icon.Elements.Menu",
+    "class_name": "ModuleScript",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Mapa-4.ReplicatedStorage.Modules.Icon.Elements.Dropdown",
+    "class_name": "ModuleScript",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Mapa-4.Workspace.Units.Mummy75.Animate",
+    "class_name": "LocalScript",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Mapa-4.Workspace.Units.Mummy80.Animate",
+    "class_name": "LocalScript",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Mapa-4.Workspace.Units.Mummy137.Animate",
+    "class_name": "LocalScript",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Mapa-4.Workspace.Units.Mummy200.Animate",
+    "class_name": "LocalScript",
+    "reason": "source-not-present-in-export"
+  }
+]

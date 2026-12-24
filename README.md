@@ -1,13 +1,14 @@
 # Lobby e mapas capturados pelo VACExporter
 
-Cada mapa está identificado e separado em sua própria pasta. Os scripts têm lotes de até 100 arquivos.
+Cada mapa está separado, com scripts em lotes de até 100.
 
-| Mapa | Identificação | Fontes/versões | Pasta |
-| --- | --- | ---: | --- |
-| 1 — Grassland | verde | 331 | [mapas/mapa-001](mapas/mapa-001) |
-| 2 — Sands Of Eternity | areia | 426 | [mapas/mapa-002](mapas/mapa-002) |
-| 3 — Shiverpeak | neve | 400 | [mapas/mapa-003](mapas/mapa-003) |
+| Mapa | Fontes/versões | Pasta |
+| --- | ---: | --- |
+| 1 — Grassland | 331 | [mapas/mapa-001](mapas/mapa-001) |
+| 2 — Sands Of Eternity | 426 | [mapas/mapa-002](mapas/mapa-002) |
+| 3 — Shiverpeak | 400 | [mapas/mapa-003](mapas/mapa-003) |
+| 4 — Undead Fields | 327 | [mapas/mapa-004](mapas/mapa-004) |
 
-Cada pasta inclui o modelo isolado, o ZIP da cena, os scripts e os relatórios de recuperação. Há conteúdo indisponível no cliente e propriedades não recuperadas; os relatórios registram essas lacunas. Scripts reconstruídos não preservam necessariamente nomes ou comentários originais e não tiveram equivalência de comportamento verificada.
+Cada pasta inclui modelo isolado, ZIP da cena, scripts e relatórios. As capturas têm lacunas documentadas e os scripts reconstruídos não tiveram equivalência de comportamento verificada.
 
-A pasta histórica [scripts/](scripts/) preserva a coleta inicial conjunta do lobby e do mapa verde. Para o mapa verde separado, use [mapas/mapa-001/](mapas/mapa-001/).
+A pasta histórica [scripts/](scripts/) preserva a coleta conjunta inicial do lobby e do mapa verde. O Grassland separado está em [mapas/mapa-001/](mapas/mapa-001/).
