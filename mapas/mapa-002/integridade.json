@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "file": "captura-mapa-002.zip",
+      "bytes": 18765838,
+      "sha256": "22d4857d6ec83c7fc1c9eea6738ba5abb7d740d6e9df5db7336e34e0f1f3a9ed"
+    },
+    {
+      "file": "captura.json",
+      "bytes": 723,
+      "sha256": "bfa441fa3a864aee458b828cef15741d00c0b26dadbbc6d1b0f207f0c5d4bfca"
+    },
+    {
+      "file": "fontes-ausentes.json",
+      "bytes": 594,
+      "sha256": "78605f9d026e6b5b8719f03fd9a09b710917942909269ab30b2907d02bb1f388"
+    },
+    {
+      "file": "manifest.json",
+      "bytes": 120147,
+      "sha256": "6289acd813872e3c3059a8f91e84136db3bf5e4852c1dae377cdeddf903cc21d"
+    },
+    {
+      "file": "README.md",
+      "bytes": 895,
+      "sha256": "95c8b25e4ed8c51d81e2896cd94f6e60daf0d95882ed932c379aa2d38efb69dc"
+    },
+    {
+      "file": "relatorio-scripts.json",
+      "bytes": 155897,
+      "sha256": "e0eded55d882b8616d1373df38ced2b3f466e2c34f0852b19b234068b54c6bbf"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "map": "mapa-002",
+  "observed_objects": 50093,
+  "isolated_map_nodes": 745,
+  "map_hierarchy_complete": true,
+  "capture_complete": false,
+  "script_snapshot_found": 334,
+  "script_snapshot_recovered": 330,
+  "script_snapshot_unavailable": 4,
+  "script_snapshot_errors": 0,
+  "temporal_additional_sources": 96,
+  "scripts_executed": false,
+  "original_assets_recovered": false,
+  "gameplay_equivalence_verified": false,
+  "limitations": [
+    "Union of observations taken at different times",
+    "Missing properties and unobserved references recorded in scene report",
+    "Server-only and unloaded content unavailable",
+    "Reconstructed sources do not restore original comments and names"
+  ]
+}

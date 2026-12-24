@@ -1,0 +1,22 @@
+[
+  {
+    "path": "Ugc.Workspace.WeeSim.Health",
+    "class_name": "Script",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Ugc.ReplicatedStorage.Modules.Icon",
+    "class_name": "ModuleScript",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Ugc.ReplicatedStorage.Modules.Icon.Elements.Menu",
+    "class_name": "ModuleScript",
+    "reason": "source-not-present-in-export"
+  },
+  {
+    "path": "Ugc.ReplicatedStorage.Modules.Icon.Elements.Dropdown",
+    "class_name": "ModuleScript",
+    "reason": "source-not-present-in-export"
+  }
+]
